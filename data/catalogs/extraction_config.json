@@ -1,0 +1,11 @@
+{
+  "extraction_date": "002082",
+  "extraction_version": "v2",
+  "sampling_strategy": "fixed_uniform",
+  "frames_per_segment": 15,
+  "rationale": "Uniformly spaced frames provide consistent representation regardless of segment duration",
+  "annotation_file": "annotations_v1_002082.xlsx",
+  "total_segments_processed": 816,
+  "total_frames_extracted": 11153,
+  "cases_processed": 73
+}

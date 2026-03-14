@@ -1,0 +1,56 @@
+{
+  "sampling_date": "20260315",
+  "samples_per_category": 50,
+  "total_sampled": 400,
+  "category_breakdown": [
+    {
+      "subsite": "left_anterior_nasal",
+      "lighting": "white",
+      "available": 1262,
+      "sampled": 50
+    },
+    {
+      "subsite": "left_anterior_nasal",
+      "lighting": "blue",
+      "available": 977,
+      "sampled": 50
+    },
+    {
+      "subsite": "right_anterior_nasal",
+      "lighting": "white",
+      "available": 1541,
+      "sampled": 50
+    },
+    {
+      "subsite": "right_anterior_nasal",
+      "lighting": "blue",
+      "available": 997,
+      "sampled": 50
+    },
+    {
+      "subsite": "post_nasal",
+      "lighting": "white",
+      "available": 1634,
+      "sampled": 50
+    },
+    {
+      "subsite": "post_nasal",
+      "lighting": "blue",
+      "available": 1523,
+      "sampled": 50
+    },
+    {
+      "subsite": "pharynx_larynx",
+      "lighting": "white",
+      "available": 1050,
+      "sampled": 50
+    },
+    {
+      "subsite": "pharynx_larynx",
+      "lighting": "blue",
+      "available": 779,
+      "sampled": 50
+    }
+  ],
+  "random_seed": 42
+}

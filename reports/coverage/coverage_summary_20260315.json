@@ -1,0 +1,29 @@
+{
+  "report_date": "20260315",
+  "annotation_file": "annotations_v1_20260315.xlsx",
+  "total_cases": 90,
+  "segment_statistics": {
+    "total_segments": 980,
+    "successfully_parsed": 816,
+    "rejected": 5,
+    "nil_empty": 159,
+    "success_rate": "83.3%"
+  },
+  "video_availability": {
+    "videos_found": 84,
+    "videos_missing": 6,
+    "availability_rate": "93.3%",
+    "missing_case_ids": [
+      "AI003",
+      "AI009",
+      "AI011",
+      "AI024",
+      "AI048",
+      "AI088"
+    ]
+  },
+  "coverage_statistics": {
+    "mean_annotated_coverage_pct": 88.70383720992852,
+    "median_annotated_coverage_pct": 98.40180656661951
+  }
+}

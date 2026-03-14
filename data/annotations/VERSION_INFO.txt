@@ -1,0 +1,14 @@
+SGH ENT Annotation File Version Control
+==========================================
+
+Version: v1
+Date: 2026-03-15 01:26:29
+Original File: Video_Annotation_complete.xlsx
+Frozen Copy: annotations_v1_20260315.xlsx
+
+Description:
+This is the original annotation file as received from SGH ENT team.
+No modifications have been made to this version.
+
+Cases: 91 annotated cases
+Format: Multi-row header Excel file with timestamp ranges

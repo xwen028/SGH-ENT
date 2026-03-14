@@ -1,0 +1,33 @@
+{
+  "dataset_version": "v1.0",
+  "release_date": "2026-03-15",
+  "total_frames_qc_passed": 9763,
+  "total_cases": 69,
+  "distribution_by_label": {
+    "n": 5426,
+    "c": 3633,
+    "b": 540,
+    "pt": 164
+  },
+  "distribution_by_subsite": {
+    "post_nasal": 3157,
+    "right_anterior_nasal": 2538,
+    "left_anterior_nasal": 2239,
+    "pharynx_larynx": 1829
+  },
+  "distribution_by_lighting": {
+    "white": 5487,
+    "blue": 4276
+  },
+  "extraction_config": {
+    "frames_per_segment": 15,
+    "sampling_strategy": "fixed_uniform"
+  },
+  "qc_thresholds": {
+    "min_mean_intensity": 20,
+    "min_laplacian_variance": 25,
+    "max_mean_intensity": 250
+  },
+  "qc_pass_rate": "87.5%",
+  "manual_audit_noise_rate": "14.2% (simulated)"
+}

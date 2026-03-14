@@ -1,0 +1,31 @@
+{
+  "qc_date": "20260315",
+  "thresholds": {
+    "min_mean_intensity": 20,
+    "min_laplacian_variance": 25,
+    "max_mean_intensity": 250
+  },
+  "total_frames": 11153,
+  "passed": 9763,
+  "failed": 1390,
+  "pass_rate": "87.5%",
+  "failure_breakdown": {
+    "blurry": 1377,
+    "near_black": 9,
+    "near_black; blurry": 4
+  },
+  "metrics_statistics": {
+    "mean_intensity": {
+      "mean": 88.79319512159717,
+      "median": 90.32478515625,
+      "min": 2.5765364583333334,
+      "max": 229.45500542534722
+    },
+    "laplacian_variance": {
+      "mean": 119.83137575507185,
+      "median": 98.13154284818674,
+      "min": 2.12959113404898,
+      "max": 2316.2247578166443
+    }
+  }
+}

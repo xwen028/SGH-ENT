@@ -1,0 +1,401 @@
+filename,case_id,label,subsite,lighting,segment_id,anatomical_region_correct,image_quality_acceptable,issues,review_date
+AI038_left_anterior_nasal_white_SEG_0354_001242_t49.68s.png,AI038,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI026_left_anterior_nasal_white_SEG_0227_004242_t141.40s.png,AI026,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI064_left_anterior_nasal_white_SEG_0645_001357_t54.28s.png,AI064,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI025_left_anterior_nasal_white_SEG_0218_002087_t69.57s.png,AI025,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI031_left_anterior_nasal_white_SEG_0276_001180_t39.33s.png,AI031,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI028_left_anterior_nasal_white_SEG_0246_001110_t37.00s.png,AI028,n,left_anterior_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI089_left_anterior_nasal_white_SEG_0935_002400_t96.00s.png,AI089,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI026_left_anterior_nasal_white_SEG_0227_004037_t134.57s.png,AI026,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI089_left_anterior_nasal_white_SEG_0936_003575_t143.00s.png,AI089,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI028_left_anterior_nasal_white_SEG_0246_001071_t35.70s.png,AI028,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI067_left_anterior_nasal_white_SEG_0679_000928_t37.12s.png,AI067,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI025_left_anterior_nasal_white_SEG_0218_002035_t67.83s.png,AI025,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI074_left_anterior_nasal_white_SEG_0774_000550_t22.00s.png,AI074,b,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI055_left_anterior_nasal_white_SEG_0547_001158_t46.32s.png,AI055,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI067_left_anterior_nasal_white_SEG_0679_000948_t37.92s.png,AI067,n,left_anterior_nasal,white,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI036_left_anterior_nasal_white_SEG_0330_000278_t9.27s.png,AI036,n,left_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI068_left_anterior_nasal_white_SEG_0692_001553_t62.12s.png,AI068,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI073_left_anterior_nasal_white_SEG_0760_002589_t103.56s.png,AI073,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_left_anterior_nasal_white_SEG_0331_000762_t25.40s.png,AI036,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI031_left_anterior_nasal_white_SEG_0274_000220_t7.33s.png,AI031,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI057_left_anterior_nasal_white_SEG_0567_000775_t31.00s.png,AI057,c,left_anterior_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI031_left_anterior_nasal_white_SEG_0275_000582_t19.40s.png,AI031,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI068_left_anterior_nasal_white_SEG_0692_001589_t63.56s.png,AI068,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI049_left_anterior_nasal_white_SEG_0481_000725_t29.00s.png,AI049,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI067_left_anterior_nasal_white_SEG_0679_000850_t34.00s.png,AI067,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI078_left_anterior_nasal_white_SEG_0819_001344_t53.76s.png,AI078,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI053_left_anterior_nasal_white_SEG_0524_000221_t8.84s.png,AI053,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI051_left_anterior_nasal_white_SEG_0503_000092_t3.68s.png,AI051,n,left_anterior_nasal,white,SEG,YES,NO,Scope too close/too far,15/3/26
+AI017_left_anterior_nasal_white_SEG_0141_000231_t7.70s.png,AI017,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI069_left_anterior_nasal_white_SEG_0706_001653_t66.12s.png,AI069,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI066_left_anterior_nasal_white_SEG_0666_000453_t18.12s.png,AI066,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_left_anterior_nasal_white_SEG_0331_000685_t22.83s.png,AI036,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI050_left_anterior_nasal_white_SEG_0492_001042_t41.68s.png,AI050,c,left_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI069_left_anterior_nasal_white_SEG_0707_002285_t91.40s.png,AI069,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI041_left_anterior_nasal_white_SEG_0396_002557_t102.28s.png,AI041,n,left_anterior_nasal,white,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI070_left_anterior_nasal_white_SEG_0724_000416_t16.64s.png,AI070,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI068_left_anterior_nasal_white_SEG_0692_001580_t63.20s.png,AI068,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI030_left_anterior_nasal_white_SEG_0266_000360_t12.00s.png,AI030,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI058_left_anterior_nasal_white_SEG_0578_000000_t0.00s.png,AI058,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI067_left_anterior_nasal_white_SEG_0679_000987_t39.48s.png,AI067,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI066_left_anterior_nasal_white_SEG_0666_000610_t24.40s.png,AI066,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI040_left_anterior_nasal_white_SEG_0378_000146_t5.84s.png,AI040,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI015_left_anterior_nasal_white_SEG_0120_006240_t208.00s.png,AI015,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI044_left_anterior_nasal_white_SEG_0427_000935_t37.40s.png,AI044,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI064_left_anterior_nasal_white_SEG_0645_001389_t55.56s.png,AI064,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI073_left_anterior_nasal_white_SEG_0760_002557_t102.28s.png,AI073,c,left_anterior_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI040_left_anterior_nasal_white_SEG_0379_000600_t24.00s.png,AI040,n,left_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI071_left_anterior_nasal_white_SEG_0734_002400_t96.00s.png,AI071,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI044_left_anterior_nasal_white_SEG_0427_000955_t38.20s.png,AI044,n,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI066_left_anterior_nasal_white_SEG_0666_000551_t22.04s.png,AI066,c,left_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI015_left_anterior_nasal_blue_SEG_0127_004575_t152.50s.png,AI015,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI078_left_anterior_nasal_blue_SEG_0824_001807_t72.28s.png,AI078,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI070_left_anterior_nasal_blue_SEG_0728_002425_t97.00s.png,AI070,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI067_left_anterior_nasal_blue_SEG_0685_001978_t79.12s.png,AI067,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI075_left_anterior_nasal_blue_SEG_0787_001435_t57.40s.png,AI075,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI060_left_anterior_nasal_blue_SEG_0608_001085_t43.40s.png,AI060,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI061_left_anterior_nasal_blue_SEG_0621_003814_t152.56s.png,AI061,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI078_left_anterior_nasal_blue_SEG_0824_001821_t72.84s.png,AI078,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI054_left_anterior_nasal_blue_SEG_0540_002325_t93.00s.png,AI054,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI070_left_anterior_nasal_blue_SEG_0728_002189_t87.56s.png,AI070,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI062_left_anterior_nasal_blue_SEG_0629_000825_t33.00s.png,AI062,c,left_anterior_nasal,blue,SEG,NO,YES,Unclear anatomical landmarks,15/3/26
+AI075_left_anterior_nasal_blue_SEG_0787_001357_t54.28s.png,AI075,c,left_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI076_left_anterior_nasal_blue_SEG_0799_002817_t112.68s.png,AI076,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI037_left_anterior_nasal_blue_SEG_0348_001232_t49.28s.png,AI037,pt,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI076_left_anterior_nasal_blue_SEG_0799_002819_t112.76s.png,AI076,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI069_left_anterior_nasal_blue_SEG_0715_002450_t98.00s.png,AI069,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI072_left_anterior_nasal_blue_SEG_0752_001266_t50.64s.png,AI072,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI033_left_anterior_nasal_blue_SEG_0301_002856_t95.20s.png,AI033,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI062_left_anterior_nasal_blue_SEG_0629_000812_t32.48s.png,AI062,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI065_left_anterior_nasal_blue_SEG_0661_000875_t35.00s.png,AI065,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI072_left_anterior_nasal_blue_SEG_0754_002921_t116.84s.png,AI072,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI072_left_anterior_nasal_blue_SEG_0754_002950_t118.00s.png,AI072,c,left_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI038_left_anterior_nasal_blue_SEG_0361_003050_t122.00s.png,AI038,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI053_left_anterior_nasal_blue_SEG_0530_002614_t104.56s.png,AI053,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI069_left_anterior_nasal_blue_SEG_0715_002375_t95.00s.png,AI069,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI033_left_anterior_nasal_blue_SEG_0301_002633_t87.77s.png,AI033,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI067_left_anterior_nasal_blue_SEG_0685_001914_t76.56s.png,AI067,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI091_left_anterior_nasal_blue_SEG_0974_002592_t103.68s.png,AI091,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI055_left_anterior_nasal_blue_SEG_0552_002275_t91.00s.png,AI055,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI022_left_anterior_nasal_blue_SEG_0194_002550_t85.00s.png,AI022,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI089_left_anterior_nasal_blue_SEG_0943_002600_t104.00s.png,AI089,c,left_anterior_nasal,blue,SEG,YES,NO,Scope too close/too far,15/3/26
+AI087_left_anterior_nasal_blue_SEG_0922_003112_t124.48s.png,AI087,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI076_left_anterior_nasal_blue_SEG_0799_002803_t112.12s.png,AI076,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI037_left_anterior_nasal_blue_SEG_0348_001332_t53.28s.png,AI037,pt,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI060_left_anterior_nasal_blue_SEG_0609_001817_t72.68s.png,AI060,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI017_left_anterior_nasal_blue_SEG_0145_002151_t71.70s.png,AI017,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI090_left_anterior_nasal_blue_SEG_0960_002753_t110.12s.png,AI090,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI054_left_anterior_nasal_blue_SEG_0541_003332_t133.28s.png,AI054,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI063_left_anterior_nasal_blue_SEG_0639_002119_t84.76s.png,AI063,b,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI068_left_anterior_nasal_blue_SEG_0700_002128_t85.12s.png,AI068,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI065_left_anterior_nasal_blue_SEG_0661_000955_t38.20s.png,AI065,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI065_left_anterior_nasal_blue_SEG_0661_000971_t38.84s.png,AI065,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI022_left_anterior_nasal_blue_SEG_0194_002460_t82.00s.png,AI022,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI015_left_anterior_nasal_blue_SEG_0127_004870_t162.33s.png,AI015,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI035_left_anterior_nasal_blue_SEG_0324_003222_t107.40s.png,AI035,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI063_left_anterior_nasal_blue_SEG_0639_002198_t87.92s.png,AI063,b,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI062_left_anterior_nasal_blue_SEG_0630_001225_t49.00s.png,AI062,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI086_left_anterior_nasal_blue_SEG_0909_002142_t85.68s.png,AI086,c,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI045_left_anterior_nasal_blue_SEG_0445_001926_t77.04s.png,AI045,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI039_left_anterior_nasal_blue_SEG_0373_001587_t63.48s.png,AI039,n,left_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI090_right_anterior_nasal_white_SEG_0953_000867_t34.68s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI061_right_anterior_nasal_white_SEG_0617_000575_t23.00s.png,AI061,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI051_right_anterior_nasal_white_SEG_0508_002067_t82.68s.png,AI051,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI074_right_anterior_nasal_white_SEG_0775_000250_t10.00s.png,AI074,b,right_anterior_nasal,white,SEG,YES,NO,Secretions obscuring view,15/3/26
+AI044_right_anterior_nasal_white_SEG_0428_000042_t1.68s.png,AI044,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI042_right_anterior_nasal_white_SEG_0409_000107_t4.28s.png,AI042,b,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI090_right_anterior_nasal_white_SEG_0953_000932_t37.28s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI067_right_anterior_nasal_white_SEG_0681_000771_t30.84s.png,AI067,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI068_right_anterior_nasal_white_SEG_0693_000232_t9.28s.png,AI068,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI059_right_anterior_nasal_white_SEG_0594_001085_t43.40s.png,AI059,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI090_right_anterior_nasal_white_SEG_0952_000069_t2.76s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI039_right_anterior_nasal_white_SEG_0368_000019_t0.76s.png,AI039,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI061_right_anterior_nasal_white_SEG_0617_000550_t22.00s.png,AI061,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI040_right_anterior_nasal_white_SEG_0381_000039_t1.56s.png,AI040,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI087_right_anterior_nasal_white_SEG_0915_000825_t33.00s.png,AI087,c,right_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI065_right_anterior_nasal_white_SEG_0658_000839_t33.56s.png,AI065,n,right_anterior_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI071_right_anterior_nasal_white_SEG_0737_002035_t81.40s.png,AI071,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI076_right_anterior_nasal_white_SEG_0794_000867_t34.68s.png,AI076,c,right_anterior_nasal,white,SEG,YES,NO,Scope too close/too far,15/3/26
+AI040_right_anterior_nasal_white_SEG_0382_000275_t11.00s.png,AI040,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI033_right_anterior_nasal_white_SEG_0297_000042_t1.40s.png,AI033,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_right_anterior_nasal_white_SEG_0332_000053_t1.77s.png,AI036,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_right_anterior_nasal_white_SEG_0333_000454_t15.13s.png,AI036,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI055_right_anterior_nasal_white_SEG_0548_000273_t10.92s.png,AI055,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI090_right_anterior_nasal_white_SEG_0954_001825_t73.00s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI055_right_anterior_nasal_white_SEG_0549_000950_t38.00s.png,AI055,n,right_anterior_nasal,white,SEG,YES,NO,Secretions obscuring view,15/3/26
+AI015_right_anterior_nasal_white_SEG_0122_000930_t31.00s.png,AI015,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI054_right_anterior_nasal_white_SEG_0536_000878_t35.12s.png,AI054,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI066_right_anterior_nasal_white_SEG_0667_000017_t0.68s.png,AI066,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI031_right_anterior_nasal_white_SEG_0279_000767_t25.57s.png,AI031,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI064_right_anterior_nasal_white_SEG_0647_001053_t42.12s.png,AI064,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI061_right_anterior_nasal_white_SEG_0618_002132_t85.28s.png,AI061,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI056_right_anterior_nasal_white_SEG_0557_000287_t11.48s.png,AI056,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI013_right_anterior_nasal_white_SEG_0104_000872_t29.07s.png,AI013,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI029_right_anterior_nasal_white_SEG_0256_000000_t0.00s.png,AI029,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI075_right_anterior_nasal_white_SEG_0784_000467_t18.68s.png,AI075,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI081_right_anterior_nasal_white_SEG_0852_000000_t0.00s.png,AI081,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI045_right_anterior_nasal_white_SEG_0442_002360_t94.40s.png,AI045,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI033_right_anterior_nasal_white_SEG_0297_000117_t3.90s.png,AI033,n,right_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI013_right_anterior_nasal_white_SEG_0104_000634_t21.13s.png,AI013,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI066_right_anterior_nasal_white_SEG_0669_000703_t28.12s.png,AI066,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_right_anterior_nasal_white_SEG_0333_000300_t10.00s.png,AI036,n,right_anterior_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI041_right_anterior_nasal_white_SEG_0397_000142_t5.68s.png,AI041,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI087_right_anterior_nasal_white_SEG_0916_004130_t165.20s.png,AI087,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI089_right_anterior_nasal_white_SEG_0937_000250_t10.00s.png,AI089,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI047_right_anterior_nasal_white_SEG_0461_000100_t4.00s.png,AI047,c,right_anterior_nasal,white,SEG,YES,NO,Scope too close/too far,15/3/26
+AI022_right_anterior_nasal_white_SEG_0191_000462_t15.40s.png,AI022,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI087_right_anterior_nasal_white_SEG_0916_004200_t168.00s.png,AI087,c,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI051_right_anterior_nasal_white_SEG_0508_002014_t80.56s.png,AI051,n,right_anterior_nasal,white,SEG,YES,YES,None,15/3/26
+AI068_right_anterior_nasal_white_SEG_0694_000728_t29.12s.png,AI068,n,right_anterior_nasal,white,SEG,NO,YES,Unclear anatomical landmarks,15/3/26
+AI057_right_anterior_nasal_white_SEG_0569_000225_t9.00s.png,AI057,c,right_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI050_right_anterior_nasal_blue_SEG_0499_001875_t75.00s.png,AI050,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI056_right_anterior_nasal_blue_SEG_0563_004267_t170.68s.png,AI056,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI071_right_anterior_nasal_blue_SEG_0742_003125_t125.00s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI053_right_anterior_nasal_blue_SEG_0531_002828_t113.12s.png,AI053,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI061_right_anterior_nasal_blue_SEG_0622_002975_t119.00s.png,AI061,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI076_right_anterior_nasal_blue_SEG_0800_001639_t65.56s.png,AI076,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI062_right_anterior_nasal_blue_SEG_0631_000571_t22.84s.png,AI062,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI049_right_anterior_nasal_blue_SEG_0487_001950_t78.00s.png,AI049,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI066_right_anterior_nasal_blue_SEG_0674_001032_t41.28s.png,AI066,c,right_anterior_nasal,blue,SEG,NO,YES,Unclear anatomical landmarks,15/3/26
+AI026_right_anterior_nasal_blue_SEG_0232_002740_t91.33s.png,AI026,n,right_anterior_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26
+AI054_right_anterior_nasal_blue_SEG_0543_002092_t83.68s.png,AI054,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI045_right_anterior_nasal_blue_SEG_0446_001739_t69.56s.png,AI045,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI034_right_anterior_nasal_blue_SEG_0315_003698_t123.27s.png,AI034,n,right_anterior_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26
+AI078_right_anterior_nasal_blue_SEG_0825_001950_t78.00s.png,AI078,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI091_right_anterior_nasal_blue_SEG_0975_000717_t28.68s.png,AI091,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI075_right_anterior_nasal_blue_SEG_0789_000707_t28.28s.png,AI075,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI067_right_anterior_nasal_blue_SEG_0686_001380_t55.20s.png,AI067,n,right_anterior_nasal,blue,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI057_right_anterior_nasal_blue_SEG_0575_001525_t61.00s.png,AI057,c,right_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI064_right_anterior_nasal_blue_SEG_0652_001475_t59.00s.png,AI064,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI071_right_anterior_nasal_blue_SEG_0743_004226_t169.04s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI076_right_anterior_nasal_blue_SEG_0800_001564_t62.56s.png,AI076,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI055_right_anterior_nasal_blue_SEG_0553_001450_t58.00s.png,AI055,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI091_right_anterior_nasal_blue_SEG_0976_001307_t52.28s.png,AI091,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI034_right_anterior_nasal_blue_SEG_0315_003724_t124.13s.png,AI034,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI091_right_anterior_nasal_blue_SEG_0975_000825_t33.00s.png,AI091,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI075_right_anterior_nasal_blue_SEG_0789_001076_t43.04s.png,AI075,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI015_right_anterior_nasal_blue_SEG_0128_003957_t131.90s.png,AI015,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI022_right_anterior_nasal_blue_SEG_0195_002052_t68.40s.png,AI022,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI056_right_anterior_nasal_blue_SEG_0563_004275_t171.00s.png,AI056,n,right_anterior_nasal,blue,SEG,NO,YES,Unclear anatomical landmarks,15/3/26
+AI039_right_anterior_nasal_blue_SEG_0374_001342_t53.68s.png,AI039,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI078_right_anterior_nasal_blue_SEG_0825_001962_t78.48s.png,AI078,c,right_anterior_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26
+AI053_right_anterior_nasal_blue_SEG_0531_002989_t119.56s.png,AI053,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI052_right_anterior_nasal_blue_SEG_0521_001896_t75.84s.png,AI052,b,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI049_right_anterior_nasal_blue_SEG_0486_001266_t50.64s.png,AI049,c,right_anterior_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26
+AI052_right_anterior_nasal_blue_SEG_0521_001821_t72.84s.png,AI052,b,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI043_right_anterior_nasal_blue_SEG_0423_001550_t62.00s.png,AI043,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI023_right_anterior_nasal_blue_SEG_0205_003617_t120.57s.png,AI023,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI071_right_anterior_nasal_blue_SEG_0743_004250_t170.00s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI017_right_anterior_nasal_blue_SEG_0146_001881_t62.70s.png,AI017,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI078_right_anterior_nasal_blue_SEG_0825_001825_t73.00s.png,AI078,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI056_right_anterior_nasal_blue_SEG_0563_004325_t173.00s.png,AI056,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI064_right_anterior_nasal_blue_SEG_0652_001507_t60.28s.png,AI064,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI054_right_anterior_nasal_blue_SEG_0542_001501_t60.04s.png,AI054,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI066_right_anterior_nasal_blue_SEG_0674_000796_t31.84s.png,AI066,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI071_right_anterior_nasal_blue_SEG_0742_002753_t110.12s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI076_right_anterior_nasal_blue_SEG_0801_002303_t92.12s.png,AI076,c,right_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI036_right_anterior_nasal_blue_SEG_0338_002734_t91.13s.png,AI036,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI061_right_anterior_nasal_blue_SEG_0622_003017_t120.68s.png,AI061,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI072_right_anterior_nasal_blue_SEG_0755_002639_t105.56s.png,AI072,c,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI034_right_anterior_nasal_blue_SEG_0315_003788_t126.27s.png,AI034,n,right_anterior_nasal,blue,SEG,YES,YES,None,15/3/26
+AI051_post_nasal_white_SEG_0510_001375_t55.00s.png,AI051,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI045_post_nasal_white_SEG_0443_000689_t27.56s.png,AI045,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI031_post_nasal_white_SEG_0280_001140_t38.00s.png,AI031,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI025_post_nasal_white_SEG_0221_001922_t64.07s.png,AI025,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI069_post_nasal_white_SEG_0712_003564_t142.56s.png,AI069,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI063_post_nasal_white_SEG_0637_000562_t22.48s.png,AI063,b,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI025_post_nasal_white_SEG_0220_000317_t10.57s.png,AI025,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI050_post_nasal_white_SEG_0494_000525_t21.00s.png,AI050,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI059_post_nasal_white_SEG_0595_000737_t29.48s.png,AI059,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI023_post_nasal_white_SEG_0202_004435_t147.83s.png,AI023,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI091_post_nasal_white_SEG_0970_001596_t63.84s.png,AI091,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI038_post_nasal_white_SEG_0358_000332_t13.28s.png,AI038,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI049_post_nasal_white_SEG_0483_000400_t16.00s.png,AI049,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI090_post_nasal_white_SEG_0956_000400_t16.00s.png,AI090,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI029_post_nasal_white_SEG_0259_002770_t92.33s.png,AI029,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI031_post_nasal_white_SEG_0280_001095_t36.50s.png,AI031,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI042_post_nasal_white_SEG_0411_000971_t38.84s.png,AI042,b,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_post_nasal_white_SEG_0335_003407_t113.57s.png,AI036,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI042_post_nasal_white_SEG_0411_000960_t38.40s.png,AI042,b,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_post_nasal_white_SEG_0334_001035_t34.50s.png,AI036,n,post_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI071_post_nasal_white_SEG_0738_000825_t33.00s.png,AI071,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI047_post_nasal_white_SEG_0463_002005_t80.20s.png,AI047,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI014_post_nasal_white_SEG_0114_001712_t57.06s.png,AI014,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI050_post_nasal_white_SEG_0494_000428_t17.12s.png,AI050,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI060_post_nasal_white_SEG_0605_000403_t16.12s.png,AI060,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI069_post_nasal_white_SEG_0710_000450_t18.00s.png,AI069,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI028_post_nasal_white_SEG_0248_001380_t46.00s.png,AI028,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI040_post_nasal_white_SEG_0386_001835_t73.40s.png,AI040,n,post_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI055_post_nasal_white_SEG_0550_000473_t18.92s.png,AI055,n,post_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI087_post_nasal_white_SEG_0917_000325_t13.00s.png,AI087,c,post_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI064_post_nasal_white_SEG_0649_000248_t9.92s.png,AI064,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI041_post_nasal_white_SEG_0398_000907_t36.28s.png,AI041,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI028_post_nasal_white_SEG_0249_002997_t99.90s.png,AI028,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI025_post_nasal_white_SEG_0221_001915_t63.83s.png,AI025,n,post_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI040_post_nasal_white_SEG_0385_001660_t66.40s.png,AI040,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI036_post_nasal_white_SEG_0335_003214_t107.13s.png,AI036,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI022_post_nasal_white_SEG_0192_000846_t28.20s.png,AI022,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI023_post_nasal_white_SEG_0201_001320_t44.00s.png,AI023,n,post_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI089_post_nasal_white_SEG_0940_001885_t75.40s.png,AI089,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI058_post_nasal_white_SEG_0582_002050_t82.00s.png,AI058,n,post_nasal,white,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI015_post_nasal_white_SEG_0125_006634_t221.13s.png,AI015,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI042_post_nasal_white_SEG_0411_000928_t37.12s.png,AI042,b,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI059_post_nasal_white_SEG_0595_000675_t27.00s.png,AI059,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI087_post_nasal_white_SEG_0917_000300_t12.00s.png,AI087,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI091_post_nasal_white_SEG_0970_001739_t69.56s.png,AI091,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI063_post_nasal_white_SEG_0637_000487_t19.48s.png,AI063,b,post_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI022_post_nasal_white_SEG_0192_000540_t18.00s.png,AI022,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI091_post_nasal_white_SEG_0969_000317_t12.68s.png,AI091,c,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI070_post_nasal_white_SEG_0726_000687_t27.48s.png,AI070,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI071_post_nasal_white_SEG_0739_002535_t101.40s.png,AI071,n,post_nasal,white,SEG,YES,YES,None,15/3/26
+AI074_post_nasal_blue_SEG_0780_000994_t39.76s.png,AI074,b,post_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26
+AI081_post_nasal_blue_SEG_0862_003160_t126.40s.png,AI081,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI038_post_nasal_blue_SEG_0364_002135_t85.40s.png,AI038,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI061_post_nasal_blue_SEG_0623_003214_t128.56s.png,AI061,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI045_post_nasal_blue_SEG_0447_000798_t31.92s.png,AI045,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI013_post_nasal_blue_SEG_0109_003261_t108.70s.png,AI013,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI076_post_nasal_blue_SEG_0803_002575_t103.00s.png,AI076,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI090_post_nasal_blue_SEG_0964_003096_t123.84s.png,AI090,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI010_post_nasal_blue_SEG_0081_000910_t30.33s.png,AI010,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI026_post_nasal_blue_SEG_0233_002695_t89.83s.png,AI026,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI034_post_nasal_blue_SEG_0317_003852_t128.40s.png,AI034,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI060_post_nasal_blue_SEG_0614_001850_t74.00s.png,AI060,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI026_post_nasal_blue_SEG_0234_003925_t130.83s.png,AI026,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI068_post_nasal_blue_SEG_0703_001250_t50.00s.png,AI068,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI052_post_nasal_blue_SEG_0522_002067_t82.68s.png,AI052,b,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI027_post_nasal_blue_SEG_0242_002033_t67.77s.png,AI027,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI040_post_nasal_blue_SEG_0392_001730_t69.20s.png,AI040,n,post_nasal,blue,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI047_post_nasal_blue_SEG_0467_000450_t18.00s.png,AI047,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI069_post_nasal_blue_SEG_0721_003650_t146.00s.png,AI069,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI035_post_nasal_blue_SEG_0326_001200_t40.00s.png,AI035,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI063_post_nasal_blue_SEG_0642_002567_t102.68s.png,AI063,b,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI038_post_nasal_blue_SEG_0364_002403_t96.12s.png,AI038,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI046_post_nasal_blue_SEG_0458_002207_t88.28s.png,AI046,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI039_post_nasal_blue_SEG_0376_000646_t25.84s.png,AI039,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI047_post_nasal_blue_SEG_0467_000725_t29.00s.png,AI047,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI036_post_nasal_blue_SEG_0340_002927_t97.57s.png,AI036,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI065_post_nasal_blue_SEG_0664_001685_t67.40s.png,AI065,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI073_post_nasal_blue_SEG_0771_004010_t160.40s.png,AI073,c,post_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26
+AI060_post_nasal_blue_SEG_0614_001892_t75.68s.png,AI060,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI063_post_nasal_blue_SEG_0642_002535_t101.40s.png,AI063,b,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI066_post_nasal_blue_SEG_0677_001485_t59.40s.png,AI066,c,post_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26
+AI039_post_nasal_blue_SEG_0375_000503_t20.12s.png,AI039,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI026_post_nasal_blue_SEG_0234_003360_t112.00s.png,AI026,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI073_post_nasal_blue_SEG_0769_001176_t47.04s.png,AI073,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI038_post_nasal_blue_SEG_0365_003575_t143.00s.png,AI038,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI034_post_nasal_blue_SEG_0317_003840_t128.00s.png,AI034,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI069_post_nasal_blue_SEG_0720_002475_t99.00s.png,AI069,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI056_post_nasal_blue_SEG_0565_004867_t194.68s.png,AI056,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI039_post_nasal_blue_SEG_0376_000700_t28.00s.png,AI039,n,post_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26
+AI037_post_nasal_blue_SEG_0351_001025_t41.00s.png,AI037,pt,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI017_post_nasal_blue_SEG_0147_002370_t79.00s.png,AI017,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI022_post_nasal_blue_SEG_0196_001744_t58.13s.png,AI022,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI015_post_nasal_blue_SEG_0130_005245_t174.83s.png,AI015,n,post_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI072_post_nasal_blue_SEG_0756_001510_t60.40s.png,AI072,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI063_post_nasal_blue_SEG_0642_002551_t102.04s.png,AI063,b,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI031_post_nasal_blue_SEG_0285_001915_t63.83s.png,AI031,n,post_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI023_post_nasal_blue_SEG_0207_004410_t147.00s.png,AI023,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI058_post_nasal_blue_SEG_0588_001619_t64.76s.png,AI058,n,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI047_post_nasal_blue_SEG_0467_000607_t24.28s.png,AI047,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI054_post_nasal_blue_SEG_0544_001592_t63.68s.png,AI054,c,post_nasal,blue,SEG,YES,YES,None,15/3/26
+AI053_pharynx_larynx_white_SEG_0529_001128_t45.12s.png,AI053,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI017_pharynx_larynx_white_SEG_0144_000765_t25.50s.png,AI017,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI069_pharynx_larynx_white_SEG_0714_002200_t88.00s.png,AI069,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI039_pharynx_larynx_white_SEG_0372_000732_t29.28s.png,AI039,n,pharynx_larynx,white,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI087_pharynx_larynx_white_SEG_0921_001723_t68.92s.png,AI087,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI064_pharynx_larynx_white_SEG_0650_000817_t32.68s.png,AI064,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI015_pharynx_larynx_white_SEG_0126_002130_t71.00s.png,AI015,n,pharynx_larynx,white,SEG,NO,YES,Unclear anatomical landmarks,15/3/26
+AI055_pharynx_larynx_white_SEG_0551_000821_t32.84s.png,AI055,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI072_pharynx_larynx_white_SEG_0751_000650_t26.00s.png,AI072,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI026_pharynx_larynx_white_SEG_0230_001564_t52.13s.png,AI026,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI076_pharynx_larynx_white_SEG_0797_000825_t33.00s.png,AI076,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI017_pharynx_larynx_white_SEG_0144_000900_t30.00s.png,AI017,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI046_pharynx_larynx_white_SEG_0455_002671_t106.84s.png,AI046,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI050_pharynx_larynx_white_SEG_0496_000721_t28.84s.png,AI050,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI055_pharynx_larynx_white_SEG_0551_000553_t22.12s.png,AI055,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI090_pharynx_larynx_white_SEG_0959_002428_t97.12s.png,AI090,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI029_pharynx_larynx_white_SEG_0261_003392_t113.07s.png,AI029,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI069_pharynx_larynx_white_SEG_0714_002128_t85.12s.png,AI069,c,pharynx_larynx,white,SEG,YES,NO,Residual motion blur,15/3/26
+AI058_pharynx_larynx_white_SEG_0585_003689_t147.56s.png,AI058,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI052_pharynx_larynx_white_SEG_0519_000635_t25.40s.png,AI052,b,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI037_pharynx_larynx_white_SEG_0347_000246_t9.84s.png,AI037,pt,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI056_pharynx_larynx_white_SEG_0560_001125_t45.00s.png,AI056,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI054_pharynx_larynx_white_SEG_0539_000601_t24.04s.png,AI054,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI051_pharynx_larynx_white_SEG_0511_001814_t72.56s.png,AI051,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI078_pharynx_larynx_white_SEG_0823_000932_t37.28s.png,AI078,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI073_pharynx_larynx_white_SEG_0766_002275_t91.00s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI025_pharynx_larynx_white_SEG_0222_000990_t33.00s.png,AI025,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI073_pharynx_larynx_white_SEG_0765_000521_t20.84s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI036_pharynx_larynx_white_SEG_0336_001928_t64.27s.png,AI036,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI023_pharynx_larynx_white_SEG_0203_002138_t71.27s.png,AI023,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI041_pharynx_larynx_white_SEG_0401_001678_t67.12s.png,AI041,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI039_pharynx_larynx_white_SEG_0372_001085_t43.40s.png,AI039,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI069_pharynx_larynx_white_SEG_0714_002057_t82.28s.png,AI069,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI051_pharynx_larynx_white_SEG_0511_001678_t67.12s.png,AI051,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI075_pharynx_larynx_white_SEG_0786_000325_t13.00s.png,AI075,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI044_pharynx_larynx_white_SEG_0432_001617_t64.68s.png,AI044,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI076_pharynx_larynx_white_SEG_0797_000485_t19.40s.png,AI076,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI022_pharynx_larynx_white_SEG_0193_000947_t31.57s.png,AI022,n,pharynx_larynx,white,SEG,YES,NO,Scope too close/too far,15/3/26
+AI054_pharynx_larynx_white_SEG_0539_000723_t28.92s.png,AI054,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI031_pharynx_larynx_white_SEG_0282_002757_t91.90s.png,AI031,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI068_pharynx_larynx_white_SEG_0698_000535_t21.40s.png,AI068,n,pharynx_larynx,white,SEG,NO,YES,Unclear anatomical landmarks,15/3/26
+AI043_pharynx_larynx_white_SEG_0421_001105_t44.20s.png,AI043,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI017_pharynx_larynx_white_SEG_0144_001035_t34.50s.png,AI017,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI052_pharynx_larynx_white_SEG_0519_001171_t46.84s.png,AI052,b,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI073_pharynx_larynx_white_SEG_0766_002400_t96.00s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI023_pharynx_larynx_white_SEG_0203_001795_t59.83s.png,AI023,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI073_pharynx_larynx_white_SEG_0766_002287_t91.48s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI050_pharynx_larynx_white_SEG_0496_000632_t25.28s.png,AI050,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI030_pharynx_larynx_white_SEG_0269_001986_t66.20s.png,AI030,c,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI034_pharynx_larynx_white_SEG_0312_002858_t95.27s.png,AI034,n,pharynx_larynx,white,SEG,YES,YES,None,15/3/26
+AI035_pharynx_larynx_blue_SEG_0328_002584_t86.13s.png,AI035,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI035_pharynx_larynx_blue_SEG_0328_002526_t84.20s.png,AI035,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI059_pharynx_larynx_blue_SEG_0601_002330_t93.20s.png,AI059,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI033_pharynx_larynx_blue_SEG_0304_002100_t70.00s.png,AI033,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI017_pharynx_larynx_blue_SEG_0148_001650_t55.00s.png,AI017,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI036_pharynx_larynx_blue_SEG_0341_002502_t83.40s.png,AI036,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI049_pharynx_larynx_blue_SEG_0490_002064_t82.56s.png,AI049,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI044_pharynx_larynx_blue_SEG_0438_002066_t82.64s.png,AI044,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI074_pharynx_larynx_blue_SEG_0782_002032_t81.28s.png,AI074,b,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI068_pharynx_larynx_blue_SEG_0705_002475_t99.00s.png,AI068,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI049_pharynx_larynx_blue_SEG_0490_002178_t87.12s.png,AI049,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI067_pharynx_larynx_blue_SEG_0690_001658_t66.32s.png,AI067,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI090_pharynx_larynx_blue_SEG_0965_001553_t62.12s.png,AI090,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI030_pharynx_larynx_blue_SEG_0273_001485_t49.50s.png,AI030,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI030_pharynx_larynx_blue_SEG_0273_001755_t58.50s.png,AI030,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI015_pharynx_larynx_blue_SEG_0131_003372_t112.40s.png,AI015,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI043_pharynx_larynx_blue_SEG_0425_001400_t56.00s.png,AI043,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI073_pharynx_larynx_blue_SEG_0773_003160_t126.40s.png,AI073,c,pharynx_larynx,blue,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI042_pharynx_larynx_blue_SEG_0417_001867_t74.68s.png,AI042,b,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI041_pharynx_larynx_blue_SEG_0407_001764_t70.56s.png,AI041,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI073_pharynx_larynx_blue_SEG_0772_001710_t68.40s.png,AI073,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI025_pharynx_larynx_blue_SEG_0226_001041_t34.70s.png,AI025,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI072_pharynx_larynx_blue_SEG_0758_002346_t93.84s.png,AI072,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI043_pharynx_larynx_blue_SEG_0425_001383_t55.32s.png,AI043,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI089_pharynx_larynx_blue_SEG_0950_003182_t127.28s.png,AI089,c,pharynx_larynx,blue,SEG,NO,YES,Scope in transition between regions,15/3/26
+AI068_pharynx_larynx_blue_SEG_0705_002453_t98.12s.png,AI068,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI091_pharynx_larynx_blue_SEG_0979_001264_t50.56s.png,AI091,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI063_pharynx_larynx_blue_SEG_0643_002007_t80.28s.png,AI063,b,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI078_pharynx_larynx_blue_SEG_0829_002728_t109.12s.png,AI078,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI087_pharynx_larynx_blue_SEG_0925_001958_t78.32s.png,AI087,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI045_pharynx_larynx_blue_SEG_0449_001567_t62.68s.png,AI045,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI072_pharynx_larynx_blue_SEG_0758_001880_t75.20s.png,AI072,c,pharynx_larynx,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26
+AI023_pharynx_larynx_blue_SEG_0208_002695_t89.83s.png,AI023,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI035_pharynx_larynx_blue_SEG_0329_003480_t116.00s.png,AI035,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI090_pharynx_larynx_blue_SEG_0965_001510_t60.40s.png,AI090,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI055_pharynx_larynx_blue_SEG_0555_001883_t75.32s.png,AI055,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI038_pharynx_larynx_blue_SEG_0366_003712_t148.48s.png,AI038,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI043_pharynx_larynx_blue_SEG_0425_001303_t52.12s.png,AI043,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI069_pharynx_larynx_blue_SEG_0723_002800_t112.00s.png,AI069,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI059_pharynx_larynx_blue_SEG_0601_002442_t97.68s.png,AI059,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI069_pharynx_larynx_blue_SEG_0723_002842_t113.68s.png,AI069,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI030_pharynx_larynx_blue_SEG_0273_001800_t60.00s.png,AI030,c,pharynx_larynx,blue,SEG,YES,NO,Residual motion blur,15/3/26
+AI041_pharynx_larynx_blue_SEG_0407_001941_t77.64s.png,AI041,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI033_pharynx_larynx_blue_SEG_0304_002406_t80.20s.png,AI033,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI036_pharynx_larynx_blue_SEG_0341_002451_t81.70s.png,AI036,n,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI030_pharynx_larynx_blue_SEG_0273_001350_t45.00s.png,AI030,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI060_pharynx_larynx_blue_SEG_0615_001548_t61.92s.png,AI060,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI078_pharynx_larynx_blue_SEG_0829_002821_t112.84s.png,AI078,c,pharynx_larynx,blue,SEG,YES,NO,Poor lighting despite passing QC,15/3/26
+AI072_pharynx_larynx_blue_SEG_0758_001983_t79.32s.png,AI072,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
+AI090_pharynx_larynx_blue_SEG_0966_003285_t131.40s.png,AI090,c,pharynx_larynx,blue,SEG,YES,YES,None,15/3/26
