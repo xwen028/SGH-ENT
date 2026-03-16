@@ -10,7 +10,7 @@ This dataset contains 10033 quality-controlled frames extracted from 71 flexible
 **Dataset Revision:** v1.1  
 **Institution:** Singapore General Hospital ENT Department 
 
-
+Access to the extracted frames: **[extracted_frames](https://smu-my.sharepoint.com/:f:/g/personal/markwen_smu_edu_sg/IgDhbETS9xViQ5W-xY637CRaAd7W-zHFJp29KSSBILiC5zM?e=Ae0zSx)**
 
 ## Dataset Statistics
 
