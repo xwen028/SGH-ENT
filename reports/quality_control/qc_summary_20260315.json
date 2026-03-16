@@ -5,10 +5,10 @@
     "min_laplacian_variance": 25,
     "max_mean_intensity": 250
   },
-  "total_frames": 11153,
-  "passed": 9763,
-  "failed": 1390,
-  "pass_rate": "87.5%",
+  "total_frames": 11528,
+  "passed": 10033,
+  "failed": 1495,
+  "pass_rate": "87.0%",
   "failure_breakdown": {
     "blurry": 1377,
     "near_black": 9,
@@ -27,5 +27,6 @@
       "min": 2.12959113404898,
       "max": 2316.2247578166443
     }
-  }
+  },
+  "note": "Updated to include QC metrics for recovered videos (AI003, AI011, AI048)"
 }

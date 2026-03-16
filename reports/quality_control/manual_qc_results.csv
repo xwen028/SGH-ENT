@@ -1,0 +1,401 @@
+filename,case_id,label,subsite,lighting,segment_id,anatomical_region_correct,image_quality_acceptable,issues,review_date,qc_automated_pass,laplacian_variance,mean_intensity,manual_qc_pass
+AI038_left_anterior_nasal_white_SEG_0354_001242_t49.68s.png,AI038,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.31014081861237,120.98979383680556,True
+AI026_left_anterior_nasal_white_SEG_0227_004242_t141.40s.png,AI026,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,144.36159266330816,82.52318994341564,True
+AI064_left_anterior_nasal_white_SEG_0645_001357_t54.28s.png,AI064,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,178.52648626529813,81.53112172067901,True
+AI025_left_anterior_nasal_white_SEG_0218_002087_t69.57s.png,AI025,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,476.5891666633177,54.14246029449588,True
+AI031_left_anterior_nasal_white_SEG_0276_001180_t39.33s.png,AI031,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,129.6778095662342,75.89588541666667,True
+AI028_left_anterior_nasal_white_SEG_0246_001110_t37.00s.png,AI028,n,left_anterior_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26,True,147.38478443111006,70.0031958912037,False
+AI089_left_anterior_nasal_white_SEG_0935_002400_t96.00s.png,AI089,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.81152257467082,91.98798791956018,True
+AI026_left_anterior_nasal_white_SEG_0227_004037_t134.57s.png,AI026,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,130.22728144379408,66.74409641846708,True
+AI089_left_anterior_nasal_white_SEG_0936_003575_t143.00s.png,AI089,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.27022211367289,94.96228370949072,True
+AI028_left_anterior_nasal_white_SEG_0246_001071_t35.70s.png,AI028,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,152.01242040632144,72.83155928497942,True
+AI067_left_anterior_nasal_white_SEG_0679_000928_t37.12s.png,AI067,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,222.9741042322041,100.1027237654321,True
+AI025_left_anterior_nasal_white_SEG_0218_002035_t67.83s.png,AI025,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,484.83559941602147,54.053614647633744,True
+AI074_left_anterior_nasal_white_SEG_0774_000550_t22.00s.png,AI074,b,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.63914426921209,137.9867379195602,True
+AI055_left_anterior_nasal_white_SEG_0547_001158_t46.32s.png,AI055,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,170.22522327161363,71.41971450617284,True
+AI067_left_anterior_nasal_white_SEG_0679_000948_t37.92s.png,AI067,n,left_anterior_nasal,white,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,216.13522724479512,94.1063035300926,False
+AI036_left_anterior_nasal_white_SEG_0330_000278_t9.27s.png,AI036,n,left_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,148.13309311636465,60.87828912680041,False
+AI068_left_anterior_nasal_white_SEG_0692_001553_t62.12s.png,AI068,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,192.02349099232143,67.73893100565843,True
+AI073_left_anterior_nasal_white_SEG_0760_002589_t103.56s.png,AI073,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,41.89957327654332,106.55971354166668,True
+AI036_left_anterior_nasal_white_SEG_0331_000762_t25.40s.png,AI036,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,120.06763165046893,63.60549302340535,True
+AI031_left_anterior_nasal_white_SEG_0274_000220_t7.33s.png,AI031,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,148.9846749447158,71.33241287294238,True
+AI057_left_anterior_nasal_white_SEG_0567_000775_t31.00s.png,AI057,c,left_anterior_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26,True,150.0396045066216,54.21071727109054,False
+AI031_left_anterior_nasal_white_SEG_0275_000582_t19.40s.png,AI031,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,148.7333974726401,65.46297759130658,True
+AI068_left_anterior_nasal_white_SEG_0692_001589_t63.56s.png,AI068,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,188.82309493931945,54.734623360339505,True
+AI049_left_anterior_nasal_white_SEG_0481_000725_t29.00s.png,AI049,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,76.56262828351126,117.0025535300926,True
+AI067_left_anterior_nasal_white_SEG_0679_000850_t34.00s.png,AI067,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,221.44139272626063,91.49575038580248,True
+AI078_left_anterior_nasal_white_SEG_0819_001344_t53.76s.png,AI078,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,54.09315520138093,100.21858253761576,True
+AI053_left_anterior_nasal_white_SEG_0524_000221_t8.84s.png,AI053,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,197.11760799997495,73.16492332175926,True
+AI051_left_anterior_nasal_white_SEG_0503_000092_t3.68s.png,AI051,n,left_anterior_nasal,white,SEG,YES,NO,Scope too close/too far,15/3/26,True,202.72045122322228,77.82314541538067,False
+AI017_left_anterior_nasal_white_SEG_0141_000231_t7.70s.png,AI017,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,141.82314043209877,39.7909006880144,True
+AI069_left_anterior_nasal_white_SEG_0706_001653_t66.12s.png,AI069,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,222.9371619275233,77.80314734439301,True
+AI066_left_anterior_nasal_white_SEG_0666_000453_t18.12s.png,AI066,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,162.38515046292946,47.00977318029835,True
+AI036_left_anterior_nasal_white_SEG_0331_000685_t22.83s.png,AI036,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,121.3176253582813,69.36936985596708,True
+AI050_left_anterior_nasal_white_SEG_0492_001042_t41.68s.png,AI050,c,left_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,32.13856292792426,91.05359555844908,False
+AI069_left_anterior_nasal_white_SEG_0707_002285_t91.40s.png,AI069,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,218.7863869411185,82.12349488811728,True
+AI041_left_anterior_nasal_white_SEG_0396_002557_t102.28s.png,AI041,n,left_anterior_nasal,white,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,198.77847493317577,70.47931118184157,False
+AI070_left_anterior_nasal_white_SEG_0724_000416_t16.64s.png,AI070,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,193.48260127314813,52.94703655478395,True
+AI068_left_anterior_nasal_white_SEG_0692_001580_t63.20s.png,AI068,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,194.5670156690577,59.82317177854938,True
+AI030_left_anterior_nasal_white_SEG_0266_000360_t12.00s.png,AI030,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,159.93284431508363,74.66732944315844,True
+AI058_left_anterior_nasal_white_SEG_0578_000000_t0.00s.png,AI058,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.3834493815057,108.31294632523148,True
+AI067_left_anterior_nasal_white_SEG_0679_000987_t39.48s.png,AI067,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,188.87746895774256,93.91832465277778,True
+AI066_left_anterior_nasal_white_SEG_0666_000610_t24.40s.png,AI066,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,161.2679624788677,43.42363425925926,True
+AI040_left_anterior_nasal_white_SEG_0378_000146_t5.84s.png,AI040,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,42.236515892536254,108.05259946469909,True
+AI015_left_anterior_nasal_white_SEG_0120_006240_t208.00s.png,AI015,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,148.33049286265432,43.00769788451646,True
+AI044_left_anterior_nasal_white_SEG_0427_000935_t37.40s.png,AI044,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,194.8180370906123,86.18539271476338,True
+AI064_left_anterior_nasal_white_SEG_0645_001389_t55.56s.png,AI064,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,179.86915504959074,77.87385352366255,True
+AI073_left_anterior_nasal_white_SEG_0760_002557_t102.28s.png,AI073,c,left_anterior_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,39.75297448145431,106.94573386863426,False
+AI040_left_anterior_nasal_white_SEG_0379_000600_t24.00s.png,AI040,n,left_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,41.23247644965913,122.39843207465276,False
+AI071_left_anterior_nasal_white_SEG_0734_002400_t96.00s.png,AI071,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,42.1669320719401,119.23879087094907,True
+AI044_left_anterior_nasal_white_SEG_0427_000955_t38.20s.png,AI044,n,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,187.9373769729898,72.15605838477366,True
+AI066_left_anterior_nasal_white_SEG_0666_000551_t22.04s.png,AI066,c,left_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,169.41501398463595,45.120272472993825,True
+AI015_left_anterior_nasal_blue_SEG_0127_004575_t152.50s.png,AI015,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,169.03007040895062,64.75862139917696,True
+AI078_left_anterior_nasal_blue_SEG_0824_001807_t72.28s.png,AI078,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,47.52785548595734,101.50572808159724,True
+AI070_left_anterior_nasal_blue_SEG_0728_002425_t97.00s.png,AI070,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,186.3043605324074,36.60905960648148,True
+AI067_left_anterior_nasal_blue_SEG_0685_001978_t79.12s.png,AI067,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,202.36425440956447,92.15951067386833,True
+AI075_left_anterior_nasal_blue_SEG_0787_001435_t57.40s.png,AI075,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,244.91819438155804,104.9107934670782,True
+AI060_left_anterior_nasal_blue_SEG_0608_001085_t43.40s.png,AI060,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,36.67478485598976,99.31131221064815,True
+AI061_left_anterior_nasal_blue_SEG_0621_003814_t152.56s.png,AI061,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,283.6129330601422,93.6597466563786,True
+AI078_left_anterior_nasal_blue_SEG_0824_001821_t72.84s.png,AI078,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,53.983879713099675,106.72343135127316,True
+AI054_left_anterior_nasal_blue_SEG_0540_002325_t93.00s.png,AI054,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,52.06606868081623,93.7386548755787,True
+AI070_left_anterior_nasal_blue_SEG_0728_002189_t87.56s.png,AI070,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,214.7927989969136,63.34634773662552,True
+AI062_left_anterior_nasal_blue_SEG_0629_000825_t33.00s.png,AI062,c,left_anterior_nasal,blue,SEG,NO,YES,Unclear anatomical landmarks,15/3/26,True,173.86741136246673,92.36325633359054,False
+AI075_left_anterior_nasal_blue_SEG_0787_001357_t54.28s.png,AI075,c,left_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,232.2635189361807,101.8536093428498,False
+AI076_left_anterior_nasal_blue_SEG_0799_002817_t112.68s.png,AI076,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,62.50489932410982,136.31660337094908,True
+AI037_left_anterior_nasal_blue_SEG_0348_001232_t49.28s.png,AI037,pt,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,37.586885477230865,128.84766203703705,True
+AI076_left_anterior_nasal_blue_SEG_0799_002819_t112.76s.png,AI076,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,46.13441441428926,102.84432291666668,True
+AI069_left_anterior_nasal_blue_SEG_0715_002450_t98.00s.png,AI069,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,228.2418127350963,88.8610903742284,True
+AI072_left_anterior_nasal_blue_SEG_0752_001266_t50.64s.png,AI072,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,241.4210102782084,94.9914464377572,True
+AI033_left_anterior_nasal_blue_SEG_0301_002856_t95.20s.png,AI033,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,182.55016007821783,105.602907343107,True
+AI062_left_anterior_nasal_blue_SEG_0629_000812_t32.48s.png,AI062,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,165.52300330508925,95.72241560570988,True
+AI065_left_anterior_nasal_blue_SEG_0661_000875_t35.00s.png,AI065,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,66.27752300375361,94.08751844618055,True
+AI072_left_anterior_nasal_blue_SEG_0754_002921_t116.84s.png,AI072,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,218.09300336968388,95.59965245627572,True
+AI072_left_anterior_nasal_blue_SEG_0754_002950_t118.00s.png,AI072,c,left_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,191.1782118050197,83.26300266846708,False
+AI038_left_anterior_nasal_blue_SEG_0361_003050_t122.00s.png,AI038,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,38.22240025931347,117.86984664351851,True
+AI053_left_anterior_nasal_blue_SEG_0530_002614_t104.56s.png,AI053,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,242.35986430719117,105.07190538194445,True
+AI069_left_anterior_nasal_blue_SEG_0715_002375_t95.00s.png,AI069,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,219.19326850504723,96.95013261959876,True
+AI033_left_anterior_nasal_blue_SEG_0301_002633_t87.77s.png,AI033,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,206.06449505764795,102.04304382073045,True
+AI067_left_anterior_nasal_blue_SEG_0685_001914_t76.56s.png,AI067,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,205.8193592567696,97.67558883101852,True
+AI091_left_anterior_nasal_blue_SEG_0974_002592_t103.68s.png,AI091,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,36.10573837053747,92.47717411747684,True
+AI055_left_anterior_nasal_blue_SEG_0552_002275_t91.00s.png,AI055,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,217.96777235007485,78.57888069058642,True
+AI022_left_anterior_nasal_blue_SEG_0194_002550_t85.00s.png,AI022,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,134.56043499228394,45.66476658950617,True
+AI089_left_anterior_nasal_blue_SEG_0943_002600_t104.00s.png,AI089,c,left_anterior_nasal,blue,SEG,YES,NO,Scope too close/too far,15/3/26,True,43.77412328875036,98.26078197337964,False
+AI087_left_anterior_nasal_blue_SEG_0922_003112_t124.48s.png,AI087,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,50.65104104189343,92.00736508969908,True
+AI076_left_anterior_nasal_blue_SEG_0799_002803_t112.12s.png,AI076,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,51.60639249825183,98.8150929542824,True
+AI037_left_anterior_nasal_blue_SEG_0348_001332_t53.28s.png,AI037,pt,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,40.19692985910369,86.91088722511574,True
+AI060_left_anterior_nasal_blue_SEG_0609_001817_t72.68s.png,AI060,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,36.807724263339566,95.1522142650463,True
+AI017_left_anterior_nasal_blue_SEG_0145_002151_t71.70s.png,AI017,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,178.45081211419753,64.54690152391976,True
+AI090_left_anterior_nasal_blue_SEG_0960_002753_t110.12s.png,AI090,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,57.111891016976635,93.24028971354169,True
+AI054_left_anterior_nasal_blue_SEG_0541_003332_t133.28s.png,AI054,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,42.27803232112461,101.91350043402778,True
+AI063_left_anterior_nasal_blue_SEG_0639_002119_t84.76s.png,AI063,b,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,79.16502575174498,92.61284541377314,True
+AI068_left_anterior_nasal_blue_SEG_0700_002128_t85.12s.png,AI068,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,248.64241935902285,96.79778372556584,True
+AI065_left_anterior_nasal_blue_SEG_0661_000955_t38.20s.png,AI065,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,78.64099106105758,76.13773075810185,True
+AI065_left_anterior_nasal_blue_SEG_0661_000971_t38.84s.png,AI065,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,78.11229945674474,74.38425889756944,True
+AI022_left_anterior_nasal_blue_SEG_0194_002460_t82.00s.png,AI022,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,152.1983699845679,48.16219376929013,True
+AI015_left_anterior_nasal_blue_SEG_0127_004870_t162.33s.png,AI015,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,173.19854552469135,64.13370707947531,True
+AI035_left_anterior_nasal_blue_SEG_0324_003222_t107.40s.png,AI035,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,174.23001232602795,104.80035574202677,True
+AI063_left_anterior_nasal_blue_SEG_0639_002198_t87.92s.png,AI063,b,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,69.27862689801321,108.74955729166666,True
+AI062_left_anterior_nasal_blue_SEG_0630_001225_t49.00s.png,AI062,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,178.92083099951097,90.66951244212964,True
+AI086_left_anterior_nasal_blue_SEG_0909_002142_t85.68s.png,AI086,c,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,250.02710885534975,90.83163885673868,True
+AI045_left_anterior_nasal_blue_SEG_0445_001926_t77.04s.png,AI045,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,234.36353050877568,117.07005787037038,True
+AI039_left_anterior_nasal_blue_SEG_0373_001587_t63.48s.png,AI039,n,left_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,190.9798061342593,48.196455118312755,True
+AI090_right_anterior_nasal_white_SEG_0953_000867_t34.68s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,34.61605691570588,104.64868995949074,True
+AI061_right_anterior_nasal_white_SEG_0617_000575_t23.00s.png,AI061,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,243.38746382783492,83.4961332947531,True
+AI051_right_anterior_nasal_white_SEG_0508_002067_t82.68s.png,AI051,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,214.38130772742105,72.21389869470164,True
+AI074_right_anterior_nasal_white_SEG_0775_000250_t10.00s.png,AI074,b,right_anterior_nasal,white,SEG,YES,NO,Secretions obscuring view,15/3/26,True,38.77197624300732,125.96748119212964,False
+AI044_right_anterior_nasal_white_SEG_0428_000042_t1.68s.png,AI044,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,231.26367973110908,103.11003166795268,True
+AI042_right_anterior_nasal_white_SEG_0409_000107_t4.28s.png,AI042,b,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,38.44685710718602,125.9582515914352,True
+AI090_right_anterior_nasal_white_SEG_0953_000932_t37.28s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,69.61590425363117,84.7307175925926,True
+AI067_right_anterior_nasal_white_SEG_0681_000771_t30.84s.png,AI067,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,222.96761568042564,118.509375,True
+AI068_right_anterior_nasal_white_SEG_0693_000232_t9.28s.png,AI068,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,188.5285107570337,68.92231963734568,True
+AI059_right_anterior_nasal_white_SEG_0594_001085_t43.40s.png,AI059,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,55.040653476148776,108.37337782118055,True
+AI090_right_anterior_nasal_white_SEG_0952_000069_t2.76s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.79919194786166,100.68345052083332,True
+AI039_right_anterior_nasal_white_SEG_0368_000019_t0.76s.png,AI039,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,174.18885416666666,36.82602430555555,True
+AI061_right_anterior_nasal_white_SEG_0617_000550_t22.00s.png,AI061,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,222.47953607252992,72.49399176954732,True
+AI040_right_anterior_nasal_white_SEG_0381_000039_t1.56s.png,AI040,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,31.373411153835715,120.28055772569444,True
+AI087_right_anterior_nasal_white_SEG_0915_000825_t33.00s.png,AI087,c,right_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,42.19392473079423,129.0616995804398,False
+AI065_right_anterior_nasal_white_SEG_0658_000839_t33.56s.png,AI065,n,right_anterior_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26,True,75.24584541018332,78.33662471064815,False
+AI071_right_anterior_nasal_white_SEG_0737_002035_t81.40s.png,AI071,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,40.64540253623208,147.30240089699075,True
+AI076_right_anterior_nasal_white_SEG_0794_000867_t34.68s.png,AI076,c,right_anterior_nasal,white,SEG,YES,NO,Scope too close/too far,15/3/26,True,66.06706662201587,100.35635633680556,False
+AI040_right_anterior_nasal_white_SEG_0382_000275_t11.00s.png,AI040,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,44.362749450673,117.55978298611112,True
+AI033_right_anterior_nasal_white_SEG_0297_000042_t1.40s.png,AI033,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,150.97611399709442,63.29980388374486,True
+AI036_right_anterior_nasal_white_SEG_0332_000053_t1.77s.png,AI036,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,128.8167120818092,60.07333703060699,True
+AI036_right_anterior_nasal_white_SEG_0333_000454_t15.13s.png,AI036,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,110.89163139003732,63.54183529449588,True
+AI055_right_anterior_nasal_white_SEG_0548_000273_t10.92s.png,AI055,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,217.52180552494383,71.77220180684157,True
+AI090_right_anterior_nasal_white_SEG_0954_001825_t73.00s.png,AI090,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,69.83441901380634,97.3589113136574,True
+AI055_right_anterior_nasal_white_SEG_0549_000950_t38.00s.png,AI055,n,right_anterior_nasal,white,SEG,YES,NO,Secretions obscuring view,15/3/26,True,196.5784948849337,73.37449861754115,False
+AI015_right_anterior_nasal_white_SEG_0122_000930_t31.00s.png,AI015,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,141.07833236882715,48.39961869855967,True
+AI054_right_anterior_nasal_white_SEG_0536_000878_t35.12s.png,AI054,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,54.0276634762611,131.7891966869213,True
+AI066_right_anterior_nasal_white_SEG_0667_000017_t0.68s.png,AI066,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,163.19872829844155,44.04185136959877,True
+AI031_right_anterior_nasal_white_SEG_0279_000767_t25.57s.png,AI031,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,150.96217832434778,68.44540300282922,True
+AI064_right_anterior_nasal_white_SEG_0647_001053_t42.12s.png,AI064,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,168.18968069751878,78.15252861368313,True
+AI061_right_anterior_nasal_white_SEG_0618_002132_t85.28s.png,AI061,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,202.11336274022025,77.95379275977366,True
+AI056_right_anterior_nasal_white_SEG_0557_000287_t11.48s.png,AI056,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,37.48973401624891,116.42933883101853,True
+AI013_right_anterior_nasal_white_SEG_0104_000872_t29.07s.png,AI013,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,131.64833859689668,77.75843942901234,True
+AI029_right_anterior_nasal_white_SEG_0256_000000_t0.00s.png,AI029,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,134.0490981421116,78.25823254243826,True
+AI075_right_anterior_nasal_white_SEG_0784_000467_t18.68s.png,AI075,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,196.48659045900968,90.34138985339506,True
+AI081_right_anterior_nasal_white_SEG_0852_000000_t0.00s.png,AI081,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,28.68192881491861,69.52858940972222,True
+AI045_right_anterior_nasal_white_SEG_0442_002360_t94.40s.png,AI045,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,159.8182829925263,40.33107028034979,True
+AI033_right_anterior_nasal_white_SEG_0297_000117_t3.90s.png,AI033,n,right_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,133.34353346263163,69.93541505915638,False
+AI013_right_anterior_nasal_white_SEG_0104_000634_t21.13s.png,AI013,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,156.72053813107337,83.40220309284979,True
+AI066_right_anterior_nasal_white_SEG_0669_000703_t28.12s.png,AI066,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,157.8216994598728,43.82336435828189,True
+AI036_right_anterior_nasal_white_SEG_0333_000300_t10.00s.png,AI036,n,right_anterior_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,138.09829466368728,71.88036361882716,False
+AI041_right_anterior_nasal_white_SEG_0397_000142_t5.68s.png,AI041,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,181.82632957165671,72.43089731224279,True
+AI087_right_anterior_nasal_white_SEG_0916_004130_t165.20s.png,AI087,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,65.79332621233435,142.56784288194444,True
+AI089_right_anterior_nasal_white_SEG_0937_000250_t10.00s.png,AI089,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,48.84220234611888,91.2318529369213,True
+AI047_right_anterior_nasal_white_SEG_0461_000100_t4.00s.png,AI047,c,right_anterior_nasal,white,SEG,YES,NO,Scope too close/too far,15/3/26,True,246.1818290198974,102.95671521347737,False
+AI022_right_anterior_nasal_white_SEG_0191_000462_t15.40s.png,AI022,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,134.2413454861111,36.926183449074074,True
+AI087_right_anterior_nasal_white_SEG_0916_004200_t168.00s.png,AI087,c,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,33.8990999465648,124.01056206597222,True
+AI051_right_anterior_nasal_white_SEG_0508_002014_t80.56s.png,AI051,n,right_anterior_nasal,white,SEG,YES,YES,,15/3/26,True,189.1349260923588,78.37787310313786,True
+AI068_right_anterior_nasal_white_SEG_0694_000728_t29.12s.png,AI068,n,right_anterior_nasal,white,SEG,NO,YES,Unclear anatomical landmarks,15/3/26,True,174.71046950632777,57.458637152777776,False
+AI057_right_anterior_nasal_white_SEG_0569_000225_t9.00s.png,AI057,c,right_anterior_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,172.30804205201892,64.80708011831275,False
+AI050_right_anterior_nasal_blue_SEG_0499_001875_t75.00s.png,AI050,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,61.83026371906305,110.42093967013888,True
+AI056_right_anterior_nasal_blue_SEG_0563_004267_t170.68s.png,AI056,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,34.0222910632369,98.22575050636574,True
+AI071_right_anterior_nasal_blue_SEG_0742_003125_t125.00s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,59.4411745966405,113.1511624710648,True
+AI053_right_anterior_nasal_blue_SEG_0531_002828_t113.12s.png,AI053,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,256.3714828858368,100.33876961162552,True
+AI061_right_anterior_nasal_blue_SEG_0622_002975_t119.00s.png,AI061,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,258.3266324254582,85.51976466049383,True
+AI076_right_anterior_nasal_blue_SEG_0800_001639_t65.56s.png,AI076,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,81.02979926986578,92.89841760706018,True
+AI062_right_anterior_nasal_blue_SEG_0631_000571_t22.84s.png,AI062,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,183.21138576743044,94.29468701774692,True
+AI049_right_anterior_nasal_blue_SEG_0487_001950_t78.00s.png,AI049,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,44.566466411656506,117.56731011284722,True
+AI066_right_anterior_nasal_blue_SEG_0674_001032_t41.28s.png,AI066,c,right_anterior_nasal,blue,SEG,NO,YES,Unclear anatomical landmarks,15/3/26,True,174.93190345227882,77.97068656764404,False
+AI026_right_anterior_nasal_blue_SEG_0232_002740_t91.33s.png,AI026,n,right_anterior_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26,True,141.3563328995949,70.3865518904321,False
+AI054_right_anterior_nasal_blue_SEG_0543_002092_t83.68s.png,AI054,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,45.13836023405923,112.53042173032408,True
+AI045_right_anterior_nasal_blue_SEG_0446_001739_t69.56s.png,AI045,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,248.5354165294925,89.60950649434156,True
+AI034_right_anterior_nasal_blue_SEG_0315_003698_t123.27s.png,AI034,n,right_anterior_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26,True,184.05835742187404,101.30940377443416,False
+AI078_right_anterior_nasal_blue_SEG_0825_001950_t78.00s.png,AI078,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,51.95880189597871,105.14285554108795,True
+AI091_right_anterior_nasal_blue_SEG_0975_000717_t28.68s.png,AI091,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,42.76885313516782,105.12221317997684,True
+AI075_right_anterior_nasal_blue_SEG_0789_000707_t28.28s.png,AI075,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,211.22719181892597,98.99044495884772,True
+AI067_right_anterior_nasal_blue_SEG_0686_001380_t55.20s.png,AI067,n,right_anterior_nasal,blue,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,232.8844220150283,85.91988876028806,False
+AI057_right_anterior_nasal_blue_SEG_0575_001525_t61.00s.png,AI057,c,right_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,189.50206154225668,87.37285349151234,False
+AI064_right_anterior_nasal_blue_SEG_0652_001475_t59.00s.png,AI064,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,246.3589239847,96.64935394161525,True
+AI071_right_anterior_nasal_blue_SEG_0743_004226_t169.04s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,48.78310988888211,114.52239366319444,True
+AI076_right_anterior_nasal_blue_SEG_0800_001564_t62.56s.png,AI076,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,63.639631291649664,106.38262369791669,True
+AI055_right_anterior_nasal_blue_SEG_0553_001450_t58.00s.png,AI055,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,225.2169752703064,100.70099842463992,True
+AI091_right_anterior_nasal_blue_SEG_0976_001307_t52.28s.png,AI091,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,49.28913966801843,122.57243706597222,True
+AI034_right_anterior_nasal_blue_SEG_0315_003724_t124.13s.png,AI034,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,167.54591479927345,79.68480709876543,True
+AI091_right_anterior_nasal_blue_SEG_0975_000825_t33.00s.png,AI091,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,51.98222699101649,89.68922562210648,True
+AI075_right_anterior_nasal_blue_SEG_0789_001076_t43.04s.png,AI075,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,244.91777957943583,98.6185775141461,True
+AI015_right_anterior_nasal_blue_SEG_0128_003957_t131.90s.png,AI015,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,171.9392399691358,63.8785892489712,True
+AI022_right_anterior_nasal_blue_SEG_0195_002052_t68.40s.png,AI022,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,146.4223505015432,47.87448672196502,True
+AI056_right_anterior_nasal_blue_SEG_0563_004275_t171.00s.png,AI056,n,right_anterior_nasal,blue,SEG,NO,YES,Unclear anatomical landmarks,15/3/26,True,38.41682274551274,128.4396853298611,False
+AI039_right_anterior_nasal_blue_SEG_0374_001342_t53.68s.png,AI039,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,195.99393229166665,46.03479697145062,True
+AI078_right_anterior_nasal_blue_SEG_0825_001962_t78.48s.png,AI078,c,right_anterior_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26,True,42.02049365950219,115.89530815972222,False
+AI053_right_anterior_nasal_blue_SEG_0531_002989_t119.56s.png,AI053,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,232.97327250312628,103.97113859953704,True
+AI052_right_anterior_nasal_blue_SEG_0521_001896_t75.84s.png,AI052,b,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,48.961513032117296,92.90846390335648,True
+AI049_right_anterior_nasal_blue_SEG_0486_001266_t50.64s.png,AI049,c,right_anterior_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26,True,52.56658226822747,106.3387058738426,False
+AI052_right_anterior_nasal_blue_SEG_0521_001821_t72.84s.png,AI052,b,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,48.76389898901928,96.37174262152776,True
+AI043_right_anterior_nasal_blue_SEG_0423_001550_t62.00s.png,AI043,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,65.84335469153957,91.8277687355324,True
+AI023_right_anterior_nasal_blue_SEG_0205_003617_t120.57s.png,AI023,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,141.67402199074073,46.581459780092594,True
+AI071_right_anterior_nasal_blue_SEG_0743_004250_t170.00s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,45.336744915968104,105.38529260706018,True
+AI017_right_anterior_nasal_blue_SEG_0146_001881_t62.70s.png,AI017,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,188.39832465277777,60.609593782150206,True
+AI078_right_anterior_nasal_blue_SEG_0825_001825_t73.00s.png,AI078,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,51.60309104589769,79.94368815104167,True
+AI056_right_anterior_nasal_blue_SEG_0563_004325_t173.00s.png,AI056,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,66.5236474699609,40.31482385706018,True
+AI064_right_anterior_nasal_blue_SEG_0652_001507_t60.28s.png,AI064,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,239.3189894976308,98.02925990226338,True
+AI054_right_anterior_nasal_blue_SEG_0542_001501_t60.04s.png,AI054,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,44.07663951387641,90.2149877025463,True
+AI066_right_anterior_nasal_blue_SEG_0674_000796_t31.84s.png,AI066,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,163.27233458717998,57.31008953832305,True
+AI071_right_anterior_nasal_blue_SEG_0742_002753_t110.12s.png,AI071,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,51.54564231860785,97.68533528645834,True
+AI076_right_anterior_nasal_blue_SEG_0801_002303_t92.12s.png,AI076,c,right_anterior_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,43.48738565834774,152.21561631944445,False
+AI036_right_anterior_nasal_blue_SEG_0338_002734_t91.13s.png,AI036,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,185.49608203370497,91.9719693608539,True
+AI061_right_anterior_nasal_blue_SEG_0622_003017_t120.68s.png,AI061,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,291.5007865464764,98.267142811214,True
+AI072_right_anterior_nasal_blue_SEG_0755_002639_t105.56s.png,AI072,c,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,228.9264248614525,99.1054430298354,True
+AI034_right_anterior_nasal_blue_SEG_0315_003788_t126.27s.png,AI034,n,right_anterior_nasal,blue,SEG,YES,YES,,15/3/26,True,181.6776972381073,92.70149819958849,True
+AI051_post_nasal_white_SEG_0510_001375_t55.00s.png,AI051,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,163.14110517671526,77.32411795910494,True
+AI045_post_nasal_white_SEG_0443_000689_t27.56s.png,AI045,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,167.82197559957316,71.64610082304527,True
+AI031_post_nasal_white_SEG_0280_001140_t38.00s.png,AI031,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,129.7345514285371,80.14202883873457,True
+AI025_post_nasal_white_SEG_0221_001922_t64.07s.png,AI025,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,631.3175771409348,54.2150876093107,True
+AI069_post_nasal_white_SEG_0712_003564_t142.56s.png,AI069,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,179.9615007317437,87.55049784593622,True
+AI063_post_nasal_white_SEG_0637_000562_t22.48s.png,AI063,b,post_nasal,white,SEG,YES,YES,,15/3/26,True,57.49177437781817,150.50188621238425,True
+AI025_post_nasal_white_SEG_0220_000317_t10.57s.png,AI025,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,510.73734563149776,54.78519338348765,True
+AI050_post_nasal_white_SEG_0494_000525_t21.00s.png,AI050,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,35.394727324379815,122.6448021556713,True
+AI059_post_nasal_white_SEG_0595_000737_t29.48s.png,AI059,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,36.734413237376266,123.5558054832176,True
+AI023_post_nasal_white_SEG_0202_004435_t147.83s.png,AI023,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,121.17114583333333,38.09517264660494,True
+AI091_post_nasal_white_SEG_0970_001596_t63.84s.png,AI091,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,52.87055646701389,122.78602358217591,True
+AI038_post_nasal_white_SEG_0358_000332_t13.28s.png,AI038,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,69.82928267549116,116.3243435329861,True
+AI049_post_nasal_white_SEG_0483_000400_t16.00s.png,AI049,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,47.972044367273355,123.52411928530093,True
+AI090_post_nasal_white_SEG_0956_000400_t16.00s.png,AI090,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,32.01450100130505,122.15536313657408,True
+AI029_post_nasal_white_SEG_0259_002770_t92.33s.png,AI029,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,156.29825131261774,95.9356746720679,True
+AI031_post_nasal_white_SEG_0280_001095_t36.50s.png,AI031,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,121.74621816858362,69.16697273662551,True
+AI042_post_nasal_white_SEG_0411_000971_t38.84s.png,AI042,b,post_nasal,white,SEG,YES,YES,,15/3/26,True,44.87336026678085,112.92688693576387,True
+AI036_post_nasal_white_SEG_0335_003407_t113.57s.png,AI036,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,118.38681664207375,69.85433111496914,True
+AI042_post_nasal_white_SEG_0411_000960_t38.40s.png,AI042,b,post_nasal,white,SEG,YES,YES,,15/3/26,True,47.87735258585141,104.9936820023148,True
+AI036_post_nasal_white_SEG_0334_001035_t34.50s.png,AI036,n,post_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26,True,122.6953881810297,69.43897714120371,False
+AI071_post_nasal_white_SEG_0738_000825_t33.00s.png,AI071,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,41.306079020742715,134.7331571903935,True
+AI047_post_nasal_white_SEG_0463_002005_t80.20s.png,AI047,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,190.9059545758336,55.06107992541152,True
+AI014_post_nasal_white_SEG_0114_001712_t57.06s.png,AI014,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,122.48135399863624,76.80109021347737,True
+AI050_post_nasal_white_SEG_0494_000428_t17.12s.png,AI050,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,38.74020527072483,127.74064416956018,True
+AI060_post_nasal_white_SEG_0605_000403_t16.12s.png,AI060,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,45.81504403330485,131.48350441261573,True
+AI069_post_nasal_white_SEG_0710_000450_t18.00s.png,AI069,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,205.17075519356433,75.87519756301441,True
+AI028_post_nasal_white_SEG_0248_001380_t46.00s.png,AI028,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,124.314785864149,78.08328141075103,True
+AI040_post_nasal_white_SEG_0386_001835_t73.40s.png,AI040,n,post_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,29.65385043097131,137.9342556423611,False
+AI055_post_nasal_white_SEG_0550_000473_t18.92s.png,AI055,n,post_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,225.7758453806347,67.29392698688271,False
+AI087_post_nasal_white_SEG_0917_000325_t13.00s.png,AI087,c,post_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,37.65420129113727,135.01963288483796,False
+AI064_post_nasal_white_SEG_0649_000248_t9.92s.png,AI064,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,160.78426881142775,85.79504420653292,True
+AI041_post_nasal_white_SEG_0398_000907_t36.28s.png,AI041,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,169.50496283850904,79.19769820601852,True
+AI028_post_nasal_white_SEG_0249_002997_t99.90s.png,AI028,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,112.0680888309662,67.3346969843107,True
+AI025_post_nasal_white_SEG_0221_001915_t63.83s.png,AI025,n,post_nasal,white,SEG,NO,YES,Scope in transition between regions,15/3/26,True,606.8813703790544,50.39562435699588,False
+AI040_post_nasal_white_SEG_0385_001660_t66.40s.png,AI040,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,36.38194214544296,133.78696397569445,True
+AI036_post_nasal_white_SEG_0335_003214_t107.13s.png,AI036,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,107.0768706510593,67.34446437757201,True
+AI022_post_nasal_white_SEG_0192_000846_t28.20s.png,AI022,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,110.84813850308642,40.85459860468107,True
+AI023_post_nasal_white_SEG_0201_001320_t44.00s.png,AI023,n,post_nasal,white,SEG,YES,NO,Residual motion blur,15/3/26,True,117.8483738425926,40.00577690972222,False
+AI089_post_nasal_white_SEG_0940_001885_t75.40s.png,AI089,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,54.53581976990759,95.69147388599536,True
+AI058_post_nasal_white_SEG_0582_002050_t82.00s.png,AI058,n,post_nasal,white,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,42.26574944237603,131.69958912037038,False
+AI015_post_nasal_white_SEG_0125_006634_t221.13s.png,AI015,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,132.88483506944445,49.56794881687243,True
+AI042_post_nasal_white_SEG_0411_000928_t37.12s.png,AI042,b,post_nasal,white,SEG,YES,YES,,15/3/26,True,58.03383146531375,95.68892433449074,True
+AI059_post_nasal_white_SEG_0595_000675_t27.00s.png,AI059,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,27.393253414991168,114.09005859375,True
+AI087_post_nasal_white_SEG_0917_000300_t12.00s.png,AI087,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,35.30757351483828,134.90024811921296,True
+AI091_post_nasal_white_SEG_0970_001739_t69.56s.png,AI091,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,33.336061056626875,149.5415798611111,True
+AI063_post_nasal_white_SEG_0637_000487_t19.48s.png,AI063,b,post_nasal,white,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,54.94790442339108,151.0900198929398,False
+AI022_post_nasal_white_SEG_0192_000540_t18.00s.png,AI022,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,142.9329793595679,36.434509066358025,True
+AI091_post_nasal_white_SEG_0969_000317_t12.68s.png,AI091,c,post_nasal,white,SEG,YES,YES,,15/3/26,True,37.60925626963745,140.70416196469907,True
+AI070_post_nasal_white_SEG_0726_000687_t27.48s.png,AI070,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,186.3577160493827,58.240523566100826,True
+AI071_post_nasal_white_SEG_0739_002535_t101.40s.png,AI071,n,post_nasal,white,SEG,YES,YES,,15/3/26,True,51.5037855711466,124.63953269675926,True
+AI074_post_nasal_blue_SEG_0780_000994_t39.76s.png,AI074,b,post_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26,True,46.51314528709577,127.27878725405093,False
+AI081_post_nasal_blue_SEG_0862_003160_t126.40s.png,AI081,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,25.442757975260417,96.25393337673611,True
+AI038_post_nasal_blue_SEG_0364_002135_t85.40s.png,AI038,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,46.36780902042624,106.1215845630787,True
+AI061_post_nasal_blue_SEG_0623_003214_t128.56s.png,AI061,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,248.4161245949074,97.74571405606996,True
+AI045_post_nasal_blue_SEG_0447_000798_t31.92s.png,AI045,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,211.9947552729572,99.36536056455762,True
+AI013_post_nasal_blue_SEG_0109_003261_t108.70s.png,AI013,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,168.90855849609375,77.63873665766461,True
+AI076_post_nasal_blue_SEG_0803_002575_t103.00s.png,AI076,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,62.8539922402276,103.67497251157408,True
+AI090_post_nasal_blue_SEG_0964_003096_t123.84s.png,AI090,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,38.021451205401945,132.83380859375,True
+AI010_post_nasal_blue_SEG_0081_000910_t30.33s.png,AI010,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,279.05571952160494,97.63260030864195,True
+AI026_post_nasal_blue_SEG_0233_002695_t89.83s.png,AI026,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,130.29745352848136,90.6684045460391,True
+AI034_post_nasal_blue_SEG_0317_003852_t128.40s.png,AI034,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,186.07600597484412,96.02087850437243,True
+AI060_post_nasal_blue_SEG_0614_001850_t74.00s.png,AI060,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,75.79061263506384,96.32389937789353,True
+AI026_post_nasal_blue_SEG_0234_003925_t130.83s.png,AI026,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,165.91053574389335,96.78924045138888,True
+AI068_post_nasal_blue_SEG_0703_001250_t50.00s.png,AI068,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,242.9842649336366,99.2908336548354,True
+AI052_post_nasal_blue_SEG_0522_002067_t82.68s.png,AI052,b,post_nasal,blue,SEG,YES,YES,,15/3/26,True,35.11433335435655,110.1030812355324,True
+AI027_post_nasal_blue_SEG_0242_002033_t67.77s.png,AI027,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,151.96785295296291,106.32708043981482,True
+AI040_post_nasal_blue_SEG_0392_001730_t69.20s.png,AI040,n,post_nasal,blue,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,51.76285005236968,109.42660734953704,False
+AI047_post_nasal_blue_SEG_0467_000450_t18.00s.png,AI047,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,155.69829048598365,51.17123038837448,True
+AI069_post_nasal_blue_SEG_0721_003650_t146.00s.png,AI069,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,181.81048272885343,76.39387715406379,True
+AI035_post_nasal_blue_SEG_0326_001200_t40.00s.png,AI035,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,170.2455207930861,91.34920154963991,True
+AI063_post_nasal_blue_SEG_0642_002567_t102.68s.png,AI063,b,post_nasal,blue,SEG,YES,YES,,15/3/26,True,65.57873882904053,99.78871744791668,True
+AI038_post_nasal_blue_SEG_0364_002403_t96.12s.png,AI038,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,62.60332195992999,102.7832371238426,True
+AI046_post_nasal_blue_SEG_0458_002207_t88.28s.png,AI046,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,216.86993434271588,95.42412020961936,True
+AI039_post_nasal_blue_SEG_0376_000646_t25.84s.png,AI039,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,176.22375,44.58587464634773,True
+AI047_post_nasal_blue_SEG_0467_000725_t29.00s.png,AI047,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,213.55231238439296,95.61960615997944,True
+AI036_post_nasal_blue_SEG_0340_002927_t97.57s.png,AI036,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,162.11875637643422,85.13303915895062,True
+AI065_post_nasal_blue_SEG_0664_001685_t67.40s.png,AI065,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,79.70234321998196,76.42750578703703,True
+AI073_post_nasal_blue_SEG_0771_004010_t160.40s.png,AI073,c,post_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26,True,54.81186700635369,98.51683991608796,False
+AI060_post_nasal_blue_SEG_0614_001892_t75.68s.png,AI060,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,73.83127680656527,93.72019965277778,True
+AI063_post_nasal_blue_SEG_0642_002535_t101.40s.png,AI063,b,post_nasal,blue,SEG,YES,YES,,15/3/26,True,124.8859317592939,118.61557689525463,True
+AI066_post_nasal_blue_SEG_0677_001485_t59.40s.png,AI066,c,post_nasal,blue,SEG,YES,NO,Residual motion blur,15/3/26,True,200.39346788174888,69.26914014274692,False
+AI039_post_nasal_blue_SEG_0375_000503_t20.12s.png,AI039,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,154.86242862654322,37.015627250514406,True
+AI026_post_nasal_blue_SEG_0234_003360_t112.00s.png,AI026,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,155.40803762762752,105.36851208847736,True
+AI073_post_nasal_blue_SEG_0769_001176_t47.04s.png,AI073,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,37.281232337432435,112.04089409722222,True
+AI038_post_nasal_blue_SEG_0365_003575_t143.00s.png,AI038,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,48.96696587173556,107.68250325520832,True
+AI034_post_nasal_blue_SEG_0317_003840_t128.00s.png,AI034,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,169.25391874557843,93.5446416859568,True
+AI069_post_nasal_blue_SEG_0720_002475_t99.00s.png,AI069,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,195.3086255508616,91.52631381815844,True
+AI056_post_nasal_blue_SEG_0565_004867_t194.68s.png,AI056,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,68.15206832388301,102.89157081886574,True
+AI039_post_nasal_blue_SEG_0376_000700_t28.00s.png,AI039,n,post_nasal,blue,SEG,YES,NO,Secretions obscuring view,15/3/26,True,172.09427854938272,39.52736239711934,False
+AI037_post_nasal_blue_SEG_0351_001025_t41.00s.png,AI037,pt,post_nasal,blue,SEG,YES,YES,,15/3/26,True,48.31636790578865,109.8193258101852,True
+AI017_post_nasal_blue_SEG_0147_002370_t79.00s.png,AI017,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,144.27950906635803,44.39444637345679,True
+AI022_post_nasal_blue_SEG_0196_001744_t58.13s.png,AI022,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,124.45728973765432,43.178779095936214,True
+AI015_post_nasal_blue_SEG_0130_005245_t174.83s.png,AI015,n,post_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,174.11216917438273,65.57938930684156,False
+AI072_post_nasal_blue_SEG_0756_001510_t60.40s.png,AI072,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,247.61352327018503,99.73696389531894,True
+AI063_post_nasal_blue_SEG_0642_002551_t102.04s.png,AI063,b,post_nasal,blue,SEG,YES,YES,,15/3/26,True,108.31723491715326,110.14937391493056,True
+AI031_post_nasal_blue_SEG_0285_001915_t63.83s.png,AI031,n,post_nasal,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,144.81644627170337,85.24948784722223,False
+AI023_post_nasal_blue_SEG_0207_004410_t147.00s.png,AI023,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,117.70073013117285,37.867472190072014,True
+AI058_post_nasal_blue_SEG_0588_001619_t64.76s.png,AI058,n,post_nasal,blue,SEG,YES,YES,,15/3/26,True,54.23223976485524,106.83149775752317,True
+AI047_post_nasal_blue_SEG_0467_000607_t24.28s.png,AI047,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,180.9129291716641,68.07377539866255,True
+AI054_post_nasal_blue_SEG_0544_001592_t63.68s.png,AI054,c,post_nasal,blue,SEG,YES,YES,,15/3/26,True,70.41817981106676,112.70539713541666,True
+AI053_pharynx_larynx_white_SEG_0529_001128_t45.12s.png,AI053,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,165.1653443286953,80.10694862397119,True
+AI017_pharynx_larynx_white_SEG_0144_000765_t25.50s.png,AI017,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,131.4027700617284,52.47709522890946,True
+AI069_pharynx_larynx_white_SEG_0714_002200_t88.00s.png,AI069,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,188.01260609098955,89.14732992541153,True
+AI039_pharynx_larynx_white_SEG_0372_000732_t29.28s.png,AI039,n,pharynx_larynx,white,SEG,NO,YES,Scope in transition between regions,15/3/26,True,152.42908854166666,35.67182822145062,False
+AI087_pharynx_larynx_white_SEG_0921_001723_t68.92s.png,AI087,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,52.48593124841289,87.65296332465277,True
+AI064_pharynx_larynx_white_SEG_0650_000817_t32.68s.png,AI064,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,178.40412555905263,89.25207561728395,True
+AI015_pharynx_larynx_white_SEG_0126_002130_t71.00s.png,AI015,n,pharynx_larynx,white,SEG,NO,YES,Unclear anatomical landmarks,15/3/26,True,118.47438657407407,39.47701517489712,False
+AI055_pharynx_larynx_white_SEG_0551_000821_t32.84s.png,AI055,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,196.41518181343025,85.6013520769033,True
+AI072_pharynx_larynx_white_SEG_0751_000650_t26.00s.png,AI072,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,213.93751677724416,102.56462336033952,True
+AI026_pharynx_larynx_white_SEG_0230_001564_t52.13s.png,AI026,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,120.34221930577344,72.63773228523662,True
+AI076_pharynx_larynx_white_SEG_0797_000825_t33.00s.png,AI076,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,65.95130188259078,98.48480504918982,True
+AI017_pharynx_larynx_white_SEG_0144_000900_t30.00s.png,AI017,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,126.25086419753086,40.99314670138889,True
+AI046_pharynx_larynx_white_SEG_0455_002671_t106.84s.png,AI046,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,215.39761854312144,119.6033080954218,True
+AI050_pharynx_larynx_white_SEG_0496_000721_t28.84s.png,AI050,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,39.39745465638785,116.96168872974538,True
+AI055_pharynx_larynx_white_SEG_0551_000553_t22.12s.png,AI055,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,189.0458033712384,79.38716547710905,True
+AI090_pharynx_larynx_white_SEG_0959_002428_t97.12s.png,AI090,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,39.37087119928878,155.340341796875,True
+AI029_pharynx_larynx_white_SEG_0261_003392_t113.07s.png,AI029,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,144.5899729924122,79.6091634516461,True
+AI069_pharynx_larynx_white_SEG_0714_002128_t85.12s.png,AI069,c,pharynx_larynx,white,SEG,YES,NO,Residual motion blur,15/3/26,True,188.9354985882478,88.22241383744856,False
+AI058_pharynx_larynx_white_SEG_0585_003689_t147.56s.png,AI058,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,41.43738115369538,88.54711407696759,True
+AI052_pharynx_larynx_white_SEG_0519_000635_t25.40s.png,AI052,b,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,48.61050494685703,103.4165993923611,True
+AI037_pharynx_larynx_white_SEG_0347_000246_t9.84s.png,AI037,pt,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,28.43635018773844,136.09417136863425,True
+AI056_pharynx_larynx_white_SEG_0560_001125_t45.00s.png,AI056,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,29.376748896675345,144.48374348958333,True
+AI054_pharynx_larynx_white_SEG_0539_000601_t24.04s.png,AI054,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,41.74962803519802,126.01180121527776,True
+AI051_pharynx_larynx_white_SEG_0511_001814_t72.56s.png,AI051,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,175.55877635864553,77.34490097736625,True
+AI078_pharynx_larynx_white_SEG_0823_000932_t37.28s.png,AI078,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,57.438023816596136,83.04371744791666,True
+AI073_pharynx_larynx_white_SEG_0766_002275_t91.00s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,47.55789949035174,114.58982711226852,True
+AI025_pharynx_larynx_white_SEG_0222_000990_t33.00s.png,AI025,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,267.42339007981377,38.27389419367284,True
+AI073_pharynx_larynx_white_SEG_0765_000521_t20.84s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,27.61065825636004,111.58493923611113,True
+AI036_pharynx_larynx_white_SEG_0336_001928_t64.27s.png,AI036,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,120.44332026002682,63.232603362911526,True
+AI023_pharynx_larynx_white_SEG_0203_002138_t71.27s.png,AI023,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,118.334402970679,34.69276572145062,True
+AI041_pharynx_larynx_white_SEG_0401_001678_t67.12s.png,AI041,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,170.96624890745025,78.74995820473251,True
+AI039_pharynx_larynx_white_SEG_0372_001085_t43.40s.png,AI039,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,158.32045331790124,38.36127170138889,True
+AI069_pharynx_larynx_white_SEG_0714_002057_t82.28s.png,AI069,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,167.29346738607128,81.45478218235597,True
+AI051_pharynx_larynx_white_SEG_0511_001678_t67.12s.png,AI051,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,184.32689240366528,74.08860805684157,True
+AI075_pharynx_larynx_white_SEG_0786_000325_t13.00s.png,AI075,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,198.10009693283104,105.22202594521605,True
+AI044_pharynx_larynx_white_SEG_0432_001617_t64.68s.png,AI044,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,169.0642421063421,81.48100871270576,True
+AI076_pharynx_larynx_white_SEG_0797_000485_t19.40s.png,AI076,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,41.06906858452573,115.4759841579861,True
+AI022_pharynx_larynx_white_SEG_0193_000947_t31.57s.png,AI022,n,pharynx_larynx,white,SEG,YES,NO,Scope too close/too far,15/3/26,True,110.76800154320988,37.3397466563786,False
+AI054_pharynx_larynx_white_SEG_0539_000723_t28.92s.png,AI054,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,41.62179582717212,103.8286476417824,True
+AI031_pharynx_larynx_white_SEG_0282_002757_t91.90s.png,AI031,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,119.71159336382544,57.09176649305556,True
+AI068_pharynx_larynx_white_SEG_0698_000535_t21.40s.png,AI068,n,pharynx_larynx,white,SEG,NO,YES,Unclear anatomical landmarks,15/3/26,True,171.24413285311107,75.59571228780864,False
+AI043_pharynx_larynx_white_SEG_0421_001105_t44.20s.png,AI043,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,37.791915193203344,103.0913552517361,True
+AI017_pharynx_larynx_white_SEG_0144_001035_t34.50s.png,AI017,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,126.2223292824074,49.057965374228395,True
+AI052_pharynx_larynx_white_SEG_0519_001171_t46.84s.png,AI052,b,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,37.75002453907037,120.40964409722224,True
+AI073_pharynx_larynx_white_SEG_0766_002400_t96.00s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,49.880146437279976,102.35588433159722,True
+AI023_pharynx_larynx_white_SEG_0203_001795_t59.83s.png,AI023,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,134.79758969907408,43.4056997492284,True
+AI073_pharynx_larynx_white_SEG_0766_002287_t91.48s.png,AI073,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,49.09002722539902,112.57560474537036,True
+AI050_pharynx_larynx_white_SEG_0496_000632_t25.28s.png,AI050,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,38.952360968676906,106.69334997106482,True
+AI030_pharynx_larynx_white_SEG_0269_001986_t66.20s.png,AI030,c,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,114.6928394852417,66.47295412165637,True
+AI034_pharynx_larynx_white_SEG_0312_002858_t95.27s.png,AI034,n,pharynx_larynx,white,SEG,YES,YES,,15/3/26,True,115.15844231580968,69.09686085390946,True
+AI035_pharynx_larynx_blue_SEG_0328_002584_t86.13s.png,AI035,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,142.62704378000686,71.22982767489712,True
+AI035_pharynx_larynx_blue_SEG_0328_002526_t84.20s.png,AI035,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,151.62632227982095,89.53574701003086,True
+AI059_pharynx_larynx_blue_SEG_0601_002330_t93.20s.png,AI059,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,60.8801039002548,79.45331705729167,True
+AI033_pharynx_larynx_blue_SEG_0304_002100_t70.00s.png,AI033,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,145.66903788949168,77.7573945473251,True
+AI017_pharynx_larynx_blue_SEG_0148_001650_t55.00s.png,AI017,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,137.7061477623457,39.92037262088478,True
+AI036_pharynx_larynx_blue_SEG_0341_002502_t83.40s.png,AI036,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,169.0186602886231,103.04941325874483,True
+AI049_pharynx_larynx_blue_SEG_0490_002064_t82.56s.png,AI049,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,65.18934250358181,102.14194010416666,True
+AI044_pharynx_larynx_blue_SEG_0438_002066_t82.64s.png,AI044,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,174.48568422801867,72.69968090920781,True
+AI074_pharynx_larynx_blue_SEG_0782_002032_t81.28s.png,AI074,b,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,36.393351968722875,144.8510836226852,True
+AI068_pharynx_larynx_blue_SEG_0705_002475_t99.00s.png,AI068,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,247.30635182254457,99.57504549254116,True
+AI049_pharynx_larynx_blue_SEG_0490_002178_t87.12s.png,AI049,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,56.35683612396688,81.60163158275464,True
+AI067_pharynx_larynx_blue_SEG_0690_001658_t66.32s.png,AI067,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,185.4905056476523,97.9211373135288,True
+AI090_pharynx_larynx_blue_SEG_0965_001553_t62.12s.png,AI090,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,56.45175567792256,65.16199182581019,True
+AI030_pharynx_larynx_blue_SEG_0273_001485_t49.50s.png,AI030,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,172.75733638987995,96.21037599665638,True
+AI030_pharynx_larynx_blue_SEG_0273_001755_t58.50s.png,AI030,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,139.54067370675216,89.23932163065844,True
+AI015_pharynx_larynx_blue_SEG_0131_003372_t112.40s.png,AI015,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,177.39428819444444,60.27021556712963,True
+AI043_pharynx_larynx_blue_SEG_0425_001400_t56.00s.png,AI043,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,117.07416787109376,114.13512767650462,True
+AI073_pharynx_larynx_blue_SEG_0773_003160_t126.40s.png,AI073,c,pharynx_larynx,blue,SEG,NO,YES,Scope in transition between regions,15/3/26,True,52.59066243376085,88.93664424189815,False
+AI042_pharynx_larynx_blue_SEG_0417_001867_t74.68s.png,AI042,b,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,32.36732256823881,108.68062355324074,True
+AI041_pharynx_larynx_blue_SEG_0407_001764_t70.56s.png,AI041,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,203.10080815669977,98.35078414351852,True
+AI073_pharynx_larynx_blue_SEG_0772_001710_t68.40s.png,AI073,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,56.28433405531777,99.04836769386574,True
+AI025_pharynx_larynx_blue_SEG_0226_001041_t34.70s.png,AI025,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,1727.4938265988617,53.48454748585391,True
+AI072_pharynx_larynx_blue_SEG_0758_002346_t93.84s.png,AI072,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,248.7487088716705,131.63311422968107,True
+AI043_pharynx_larynx_blue_SEG_0425_001383_t55.32s.png,AI043,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,76.04063956874211,85.15347583912038,True
+AI089_pharynx_larynx_blue_SEG_0950_003182_t127.28s.png,AI089,c,pharynx_larynx,blue,SEG,NO,YES,Scope in transition between regions,15/3/26,True,41.44137769698979,102.9921238425926,False
+AI068_pharynx_larynx_blue_SEG_0705_002453_t98.12s.png,AI068,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,192.77489721451747,87.74942611882716,True
+AI091_pharynx_larynx_blue_SEG_0979_001264_t50.56s.png,AI091,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,48.531190640851015,82.93734953703704,True
+AI063_pharynx_larynx_blue_SEG_0643_002007_t80.28s.png,AI063,b,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,78.31564963511596,73.01176866319445,True
+AI078_pharynx_larynx_blue_SEG_0829_002728_t109.12s.png,AI078,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,77.7849466720852,66.92089662905093,True
+AI087_pharynx_larynx_blue_SEG_0925_001958_t78.32s.png,AI087,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,63.597066296442065,81.57574725115741,True
+AI045_pharynx_larynx_blue_SEG_0449_001567_t62.68s.png,AI045,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,217.33961607161157,104.74403742283953,True
+AI072_pharynx_larynx_blue_SEG_0758_001880_t75.20s.png,AI072,c,pharynx_larynx,blue,SEG,NO,YES,Shows adjacent anatomy,15/3/26,True,214.1868928423816,97.64861545138888,False
+AI023_pharynx_larynx_blue_SEG_0208_002695_t89.83s.png,AI023,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,156.43398823302468,48.862280896347734,True
+AI035_pharynx_larynx_blue_SEG_0329_003480_t116.00s.png,AI035,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,153.292054718249,93.22865419238684,True
+AI090_pharynx_larynx_blue_SEG_0965_001510_t60.40s.png,AI090,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,61.75881205323773,78.83063042534722,True
+AI055_pharynx_larynx_blue_SEG_0555_001883_t75.32s.png,AI055,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,189.10194008365207,91.2450462962963,True
+AI038_pharynx_larynx_blue_SEG_0366_003712_t148.48s.png,AI038,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,58.65686795514424,101.0614988425926,True
+AI043_pharynx_larynx_blue_SEG_0425_001303_t52.12s.png,AI043,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,79.524579282106,87.65375072337963,True
+AI069_pharynx_larynx_blue_SEG_0723_002800_t112.00s.png,AI069,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,193.2645018015779,95.24430716306584,True
+AI059_pharynx_larynx_blue_SEG_0601_002442_t97.68s.png,AI059,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,38.49740178467432,108.51054434317128,True
+AI069_pharynx_larynx_blue_SEG_0723_002842_t113.68s.png,AI069,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,187.13573529337188,80.80828205375515,True
+AI030_pharynx_larynx_blue_SEG_0273_001800_t60.00s.png,AI030,c,pharynx_larynx,blue,SEG,YES,NO,Residual motion blur,15/3/26,True,145.23815681703434,91.37204812885804,False
+AI041_pharynx_larynx_blue_SEG_0407_001941_t77.64s.png,AI041,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,187.593624117525,71.05125900205762,True
+AI033_pharynx_larynx_blue_SEG_0304_002406_t80.20s.png,AI033,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,189.6812634926339,88.9629509066358,True
+AI036_pharynx_larynx_blue_SEG_0341_002451_t81.70s.png,AI036,n,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,149.13114003623448,75.75636075745885,True
+AI030_pharynx_larynx_blue_SEG_0273_001350_t45.00s.png,AI030,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,138.06714939352187,83.1151573752572,True
+AI060_pharynx_larynx_blue_SEG_0615_001548_t61.92s.png,AI060,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,57.12292363785638,74.41110496238426,True
+AI078_pharynx_larynx_blue_SEG_0829_002821_t112.84s.png,AI078,c,pharynx_larynx,blue,SEG,YES,NO,Poor lighting despite passing QC,15/3/26,True,62.03150174740921,96.63457971643518,False
+AI072_pharynx_larynx_blue_SEG_0758_001983_t79.32s.png,AI072,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,222.5275037381303,102.75815361368312,True
+AI090_pharynx_larynx_blue_SEG_0966_003285_t131.40s.png,AI090,c,pharynx_larynx,blue,SEG,YES,YES,,15/3/26,True,57.28951470980703,90.73617838541666,True

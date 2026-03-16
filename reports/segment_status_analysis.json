@@ -1,0 +1,915 @@
+{
+  "status_breakdown_by_category": [
+    {
+      "subsite": "left_anterior_nasal",
+      "lighting": "blue",
+      "total_records": 110,
+      "success": 75,
+      "success_pct": "68.2%",
+      "rejected": 3,
+      "rejected_pct": "2.7%",
+      "nil_empty": 32,
+      "nil_empty_pct": "29.1%"
+    },
+    {
+      "subsite": "left_anterior_nasal",
+      "lighting": "white",
+      "total_records": 124,
+      "success": 107,
+      "success_pct": "86.3%",
+      "rejected": 0,
+      "rejected_pct": "0.0%",
+      "nil_empty": 17,
+      "nil_empty_pct": "13.7%"
+    },
+    {
+      "subsite": "pharynx_larynx",
+      "lighting": "blue",
+      "total_records": 97,
+      "success": 60,
+      "success_pct": "61.9%",
+      "rejected": 1,
+      "rejected_pct": "1.0%",
+      "nil_empty": 36,
+      "nil_empty_pct": "37.1%"
+    },
+    {
+      "subsite": "pharynx_larynx",
+      "lighting": "white",
+      "total_records": 105,
+      "success": 91,
+      "success_pct": "86.7%",
+      "rejected": 0,
+      "rejected_pct": "0.0%",
+      "nil_empty": 14,
+      "nil_empty_pct": "13.3%"
+    },
+    {
+      "subsite": "post_nasal",
+      "lighting": "blue",
+      "total_records": 140,
+      "success": 130,
+      "success_pct": "92.9%",
+      "rejected": 0,
+      "rejected_pct": "0.0%",
+      "nil_empty": 10,
+      "nil_empty_pct": "7.1%"
+    },
+    {
+      "subsite": "post_nasal",
+      "lighting": "white",
+      "total_records": 154,
+      "success": 145,
+      "success_pct": "94.2%",
+      "rejected": 0,
+      "rejected_pct": "0.0%",
+      "nil_empty": 9,
+      "nil_empty_pct": "5.8%"
+    },
+    {
+      "subsite": "right_anterior_nasal",
+      "lighting": "blue",
+      "total_records": 108,
+      "success": 76,
+      "success_pct": "70.4%",
+      "rejected": 1,
+      "rejected_pct": "0.9%",
+      "nil_empty": 31,
+      "nil_empty_pct": "28.7%"
+    },
+    {
+      "subsite": "right_anterior_nasal",
+      "lighting": "white",
+      "total_records": 142,
+      "success": 132,
+      "success_pct": "93.0%",
+      "rejected": 0,
+      "rejected_pct": "0.0%",
+      "nil_empty": 10,
+      "nil_empty_pct": "7.0%"
+    }
+  ],
+  "case_annotation_density": [
+    {
+      "case_id": "AI002",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 7,
+      "nil_empty_segments": 4,
+      "rejected_segments": 0,
+      "annotation_density_pct": "63.6%"
+    },
+    {
+      "case_id": "AI003",
+      "category": "c",
+      "total_possible_annotations": 8,
+      "annotated_segments": 6,
+      "nil_empty_segments": 2,
+      "rejected_segments": 0,
+      "annotation_density_pct": "75.0%"
+    },
+    {
+      "case_id": "AI004",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 8,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "72.7%"
+    },
+    {
+      "case_id": "AI005",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 5,
+      "nil_empty_segments": 4,
+      "rejected_segments": 0,
+      "annotation_density_pct": "55.6%"
+    },
+    {
+      "case_id": "AI006",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 7,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "70.0%"
+    },
+    {
+      "case_id": "AI007",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 6,
+      "nil_empty_segments": 2,
+      "rejected_segments": 1,
+      "annotation_density_pct": "66.7%"
+    },
+    {
+      "case_id": "AI008",
+      "category": "c",
+      "total_possible_annotations": 8,
+      "annotated_segments": 6,
+      "nil_empty_segments": 2,
+      "rejected_segments": 0,
+      "annotation_density_pct": "75.0%"
+    },
+    {
+      "case_id": "AI009",
+      "category": NaN,
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI010",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 3,
+      "nil_empty_segments": 5,
+      "rejected_segments": 0,
+      "annotation_density_pct": "37.5%"
+    },
+    {
+      "case_id": "AI011",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 7,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "70.0%"
+    },
+    {
+      "case_id": "AI012",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 7,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "70.0%"
+    },
+    {
+      "case_id": "AI013",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 5,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "62.5%"
+    },
+    {
+      "case_id": "AI014",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 4,
+      "nil_empty_segments": 5,
+      "rejected_segments": 0,
+      "annotation_density_pct": "44.4%"
+    },
+    {
+      "case_id": "AI015",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 12,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI016",
+      "category": "c",
+      "total_possible_annotations": 9,
+      "annotated_segments": 7,
+      "nil_empty_segments": 2,
+      "rejected_segments": 0,
+      "annotation_density_pct": "77.8%"
+    },
+    {
+      "case_id": "AI017",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 8,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI018",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 9,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "75.0%"
+    },
+    {
+      "case_id": "AI019",
+      "category": "pt",
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI020",
+      "category": "c",
+      "total_possible_annotations": 11,
+      "annotated_segments": 10,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "90.9%"
+    },
+    {
+      "case_id": "AI021",
+      "category": "c",
+      "total_possible_annotations": 10,
+      "annotated_segments": 5,
+      "nil_empty_segments": 4,
+      "rejected_segments": 1,
+      "annotation_density_pct": "50.0%"
+    },
+    {
+      "case_id": "AI022",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 8,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI023",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI024",
+      "category": NaN,
+      "total_possible_annotations": 9,
+      "annotated_segments": 8,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "88.9%"
+    },
+    {
+      "case_id": "AI025",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 9,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI026",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 9,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI027",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 4,
+      "nil_empty_segments": 4,
+      "rejected_segments": 0,
+      "annotation_density_pct": "50.0%"
+    },
+    {
+      "case_id": "AI028",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 8,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "72.7%"
+    },
+    {
+      "case_id": "AI029",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 7,
+      "nil_empty_segments": 4,
+      "rejected_segments": 0,
+      "annotation_density_pct": "63.6%"
+    },
+    {
+      "case_id": "AI030",
+      "category": "c",
+      "total_possible_annotations": 8,
+      "annotated_segments": 6,
+      "nil_empty_segments": 1,
+      "rejected_segments": 1,
+      "annotation_density_pct": "75.0%"
+    },
+    {
+      "case_id": "AI031",
+      "category": "n",
+      "total_possible_annotations": 13,
+      "annotated_segments": 10,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "76.9%"
+    },
+    {
+      "case_id": "AI032",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 6,
+      "nil_empty_segments": 1,
+      "rejected_segments": 1,
+      "annotation_density_pct": "75.0%"
+    },
+    {
+      "case_id": "AI033",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 10,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI034",
+      "category": "n",
+      "total_possible_annotations": 14,
+      "annotated_segments": 14,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI035",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI036",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 11,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "91.7%"
+    },
+    {
+      "case_id": "AI037",
+      "category": "pt",
+      "total_possible_annotations": 12,
+      "annotated_segments": 11,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "91.7%"
+    },
+    {
+      "case_id": "AI038",
+      "category": "c",
+      "total_possible_annotations": 13,
+      "annotated_segments": 13,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI039",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI040",
+      "category": "n",
+      "total_possible_annotations": 18,
+      "annotated_segments": 15,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "83.3%"
+    },
+    {
+      "case_id": "AI041",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 12,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI042",
+      "category": "b",
+      "total_possible_annotations": 10,
+      "annotated_segments": 9,
+      "nil_empty_segments": 0,
+      "rejected_segments": 1,
+      "annotation_density_pct": "90.0%"
+    },
+    {
+      "case_id": "AI043",
+      "category": "n",
+      "total_possible_annotations": 8,
+      "annotated_segments": 8,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI044",
+      "category": "n",
+      "total_possible_annotations": 13,
+      "annotated_segments": 13,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI045",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI046",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 7,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "70.0%"
+    },
+    {
+      "case_id": "AI047",
+      "category": "c",
+      "total_possible_annotations": 9,
+      "annotated_segments": 7,
+      "nil_empty_segments": 2,
+      "rejected_segments": 0,
+      "annotation_density_pct": "77.8%"
+    },
+    {
+      "case_id": "AI048",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 12,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI049",
+      "category": "c",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI050",
+      "category": "c",
+      "total_possible_annotations": 11,
+      "annotated_segments": 10,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "90.9%"
+    },
+    {
+      "case_id": "AI051",
+      "category": "n",
+      "total_possible_annotations": 13,
+      "annotated_segments": 10,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "76.9%"
+    },
+    {
+      "case_id": "AI052",
+      "category": "b",
+      "total_possible_annotations": 8,
+      "annotated_segments": 8,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI053",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 10,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI054",
+      "category": "c",
+      "total_possible_annotations": 13,
+      "annotated_segments": 13,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI055",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 9,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI056",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI057",
+      "category": "c",
+      "total_possible_annotations": 11,
+      "annotated_segments": 8,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "72.7%"
+    },
+    {
+      "case_id": "AI058",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 8,
+      "nil_empty_segments": 4,
+      "rejected_segments": 0,
+      "annotation_density_pct": "66.7%"
+    },
+    {
+      "case_id": "AI059",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 12,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI060",
+      "category": "c",
+      "total_possible_annotations": 14,
+      "annotated_segments": 14,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI061",
+      "category": "n",
+      "total_possible_annotations": 9,
+      "annotated_segments": 9,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI062",
+      "category": "c",
+      "total_possible_annotations": 9,
+      "annotated_segments": 5,
+      "nil_empty_segments": 4,
+      "rejected_segments": 0,
+      "annotation_density_pct": "55.6%"
+    },
+    {
+      "case_id": "AI063",
+      "category": "b",
+      "total_possible_annotations": 10,
+      "annotated_segments": 10,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI064",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 12,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI065",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 7,
+      "nil_empty_segments": 3,
+      "rejected_segments": 0,
+      "annotation_density_pct": "70.0%"
+    },
+    {
+      "case_id": "AI066",
+      "category": "c",
+      "total_possible_annotations": 13,
+      "annotated_segments": 11,
+      "nil_empty_segments": 2,
+      "rejected_segments": 0,
+      "annotation_density_pct": "84.6%"
+    },
+    {
+      "case_id": "AI067",
+      "category": "n",
+      "total_possible_annotations": 12,
+      "annotated_segments": 12,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI068",
+      "category": "n",
+      "total_possible_annotations": 15,
+      "annotated_segments": 15,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI069",
+      "category": "c",
+      "total_possible_annotations": 18,
+      "annotated_segments": 18,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI070",
+      "category": "n",
+      "total_possible_annotations": 10,
+      "annotated_segments": 10,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI071",
+      "category": "n",
+      "total_possible_annotations": 13,
+      "annotated_segments": 13,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI072",
+      "category": "c",
+      "total_possible_annotations": 12,
+      "annotated_segments": 11,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "91.7%"
+    },
+    {
+      "case_id": "AI073",
+      "category": "c",
+      "total_possible_annotations": 15,
+      "annotated_segments": 15,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI074",
+      "category": "b",
+      "total_possible_annotations": 9,
+      "annotated_segments": 9,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI075",
+      "category": "c",
+      "total_possible_annotations": 9,
+      "annotated_segments": 8,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "88.9%"
+    },
+    {
+      "case_id": "AI076",
+      "category": "c",
+      "total_possible_annotations": 13,
+      "annotated_segments": 13,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI077",
+      "category": "n",
+      "total_possible_annotations": 14,
+      "annotated_segments": 12,
+      "nil_empty_segments": 2,
+      "rejected_segments": 0,
+      "annotation_density_pct": "85.7%"
+    },
+    {
+      "case_id": "AI078",
+      "category": "c",
+      "total_possible_annotations": 11,
+      "annotated_segments": 11,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI079",
+      "category": "b",
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI080",
+      "category": "n",
+      "total_possible_annotations": 11,
+      "annotated_segments": 10,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "90.9%"
+    },
+    {
+      "case_id": "AI081",
+      "category": "n",
+      "total_possible_annotations": 15,
+      "annotated_segments": 14,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "93.3%"
+    },
+    {
+      "case_id": "AI082",
+      "category": "n",
+      "total_possible_annotations": 15,
+      "annotated_segments": 15,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI083",
+      "category": "b",
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI084",
+      "category": "b",
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI085",
+      "category": "b",
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI086",
+      "category": "c",
+      "total_possible_annotations": 10,
+      "annotated_segments": 10,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI087",
+      "category": "c",
+      "total_possible_annotations": 13,
+      "annotated_segments": 12,
+      "nil_empty_segments": 1,
+      "rejected_segments": 0,
+      "annotation_density_pct": "92.3%"
+    },
+    {
+      "case_id": "AI088",
+      "category": NaN,
+      "total_possible_annotations": 8,
+      "annotated_segments": 0,
+      "nil_empty_segments": 8,
+      "rejected_segments": 0,
+      "annotation_density_pct": "0.0%"
+    },
+    {
+      "case_id": "AI089",
+      "category": "c",
+      "total_possible_annotations": 17,
+      "annotated_segments": 17,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI090",
+      "category": "c",
+      "total_possible_annotations": 16,
+      "annotated_segments": 16,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    },
+    {
+      "case_id": "AI091",
+      "category": "c",
+      "total_possible_annotations": 14,
+      "annotated_segments": 14,
+      "nil_empty_segments": 0,
+      "rejected_segments": 0,
+      "annotation_density_pct": "100.0%"
+    }
+  ],
+  "overall_statistics": {
+    "total_segment_records": 980,
+    "successfully_parsed": 816,
+    "rejected": 5,
+    "nil_or_empty": 159,
+    "mean_segments_per_case": 9.066666666666666,
+    "median_segments_per_case": 9.5,
+    "cases_with_sparse_annotations": 7,
+    "cases_with_comprehensive_annotations": 59
+  },
+  "nil_explanation": "'Nil' entries represent anatomical subsite + lighting combinations that were \nnot annotated for a particular case. This occurs when:\n\n1. The clinician did not examine that anatomical region during the procedure\n2. The anatomical region was examined but not recorded/annotated\n3. The specific lighting condition (white light or NBI) was not used for that region\n\nExample: If a patient's flexible nasopharyngoscopy focused only on the \npharynx/larynx region, then the left anterior nasal, right anterior nasal, \nand post-nasal annotations would be marked as 'nil' or left blank.\n\nThis is NORMAL and expected behavior - not all cases require examination of \nall anatomical regions, and clinical judgment determines which areas to examine \nand which lighting conditions to use.\n\nKey points:\n- 'Nil' does NOT mean missing data or errors\n- 'Nil' reflects selective anatomical examination based on clinical indication\n- Cases with more 'nil' entries may have focused examinations\n- Distribution of 'nil' entries reveals clinical examination patterns"
+}

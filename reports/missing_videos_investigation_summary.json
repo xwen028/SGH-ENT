@@ -1,0 +1,23 @@
+{
+  "total_originally_missing": 6,
+  "recovered": 3,
+  "confirmed_missing": 3,
+  "new_frames_extracted": 375,
+  "bugs_fixed": [
+    "ONE-hyphen filename pattern",
+    "Unpadded number format",
+    "Case-insensitive extension matching"
+  ],
+  "recovered_cases": [
+    "AI003",
+    "AI011",
+    "AI048"
+  ],
+  "confirmed_missing_cases": [
+    "AI009",
+    "AI024",
+    "AI088"
+  ],
+  "final_dataset_videos": "87/90 (96.7%)",
+  "final_dataset_frames": "11,528 (before QC)"
+}

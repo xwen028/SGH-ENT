@@ -1,0 +1,34 @@
+{
+  "generation_date": "20260315",
+  "total_cases": 90,
+  "complete_cases": 71,
+  "missing_video_cases": 4,
+  "no_annotation_cases": 15,
+  "total_frames_extracted": 10959,
+  "total_frames_qc_passed": 10033,
+  "frames_per_case": {
+    "mean": 141.30985915492957,
+    "median": 150.0,
+    "min": 3,
+    "max": 270
+  },
+  "distribution_by_label": {
+    "n": {
+      "cases": 44,
+      "frames": 5606
+    },
+    "c": {
+      "cases": 22,
+      "frames": 3723
+    },
+    "b": {
+      "cases": 4,
+      "frames": 540
+    },
+    "pt": {
+      "cases": 1,
+      "frames": 164
+    }
+  },
+  "note": "Final dataset including recovered videos (AI003, AI011, AI048) with QC validation"
+}
