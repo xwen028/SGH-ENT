@@ -1,0 +1,50 @@
+SGH ENT Dataset Summary
+================================================================================
+
+Total Cases: 87
+
+Dataset Status
+--------------------------------------------------------------------------------
+Complete: 82 cases (94.3%)
+Awaiting annotation: 5 cases (5.7%)
+Excluded: 0 cases (0.0%)
+
+Cases Breakdown
+--------------------------------------------------------------------------------
+Normal (n): 51 cases, 5678 QC-passed frames.
+Cancer (c): 26 cases, 3797 QC-passed frames.
+Benign (b): 4 cases, 555 QC-passed frames.
+Post-radiotherapy (pt): 1 cases, 163 QC-passed frames.
+
+Total QC-passed frames: 10193
+
+Quality Flags
+--------------------------------------------------------------------------------
+standard_quality: 74 cases
+low_quality: 8 cases
+
+Manual Review Summary
+--------------------------------------------------------------------------------
+Partial QC Fail Cases Reviewed: 8
+  - Included with low_quality flag: 8
+  - Excluded: 0
+
+No Annotations Cases Reviewed: 5
+  - Request annotation (have footage): 5
+  - Excluded (no footage): 0
+
+Cases Awaiting Annotation
+--------------------------------------------------------------------------------
+  - b-AI079 (b): Has usable footage, needs clinical annotation.
+  - b-AI083 (b): Has usable footage, needs clinical annotation.
+  - b-AI084 (b): Has usable footage, needs clinical annotation.
+  - b-AI085 (b): Has usable footage, needs clinical annotation.
+  - pt-AI019 (pt): Has usable footage, needs clinical annotation.
+
+Files Generated
+--------------------------------------------------------------------------------
+✓ dataset_manifest_final.csv - complete dataset manifest (87 cases)
+✓ dataset_manifest_complete_only.csv - training-ready cases (82 cases)
+✓ cases_awaiting_annotation.csv - cases needing clinical annotation (5 cases)
+✓ final_exclusion_summary.json - exclusion statistics
+✓ frames_catalog_qc_passed.csv - QC-passed frames catalog (10193 frames)

@@ -1,0 +1,15 @@
+{
+  "total_cases": 87,
+  "complete_cases": 82,
+  "awaiting_annotation": 5,
+  "excluded_cases": 0,
+  "exclusion_reasons": {},
+  "manual_review_summary": {
+    "partial_qc_fail_reviewed": 8,
+    "partial_qc_fail_included": 8,
+    "no_annotations_reviewed": 5,
+    "no_annotations_with_footage": 5
+  },
+  "review_date": "2026-03-31",
+  "reviewer": ""
+}

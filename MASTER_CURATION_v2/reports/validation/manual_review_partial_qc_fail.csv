@@ -1,0 +1,9 @@
+case_id,decision,notes,review_date
+c-AI016,INCLUDE_LOW_QUALITY,Frames show identifiable pharyngeal tissue. White light frames clear enough to see structures. Narrow Band Imaging frames show vascular patterns.,31/3/26
+c-AI020,INCLUDE_LOW_QUALITY,Anatomical structures visible in white light. Narrow Band Imaging frames show clear vascular patterns.,31/3/26
+c-AI021,INCLUDE_LOW_QUALITY,"Motion blur in sample frames 0-1, but frames 2-9 show clear post-nasal structures and tissue detail. Majority usable.",31/3/26
+n-AI004,INCLUDE_LOW_QUALITY,"Frame 0 has hair/debris but frames 1-4 show clear pharyngeal tissue. Narrow Band Imaging frames (5-9) display distinct vascular patterns. Despite low Laplacian variance (9.83), anatomical structures identifiable.",31/3/26
+n-AI005,INCLUDE_LOW_QUALITY,Soft focus throughout but tissue structures visible in all frames. White light frames (0-4) show mucosal surfaces. Narrow Band Imaging frames (5-9) show vascular patterns with secretions.,31/3/26
+n-AI006,INCLUDE_LOW_QUALITY,Frames 0-4 have hair/debris visible but underlying tissue structures identifiable. NBI frames (5-9) show clear vascular patterns and mucosal detail.,31/3/26
+n-AI007,INCLUDE_LOW_QUALITY,"Frames 1-3 severely blurred, but frames 0, 4-9 show identifiable structures. Narrow Band Imaging frames (5-9) display vascular patterns. Recommend filtering blurred frames during preprocessing.",31/3/26
+n-AI018,INCLUDE_LOW_QUALITY,Frame 0 has scope/hair visible but frames 1-4 show clear pharyngeal/laryngeal structures. Narrow Band Imaging frames (5-9) show vascular detail and mucosal patterns.,31/3/26

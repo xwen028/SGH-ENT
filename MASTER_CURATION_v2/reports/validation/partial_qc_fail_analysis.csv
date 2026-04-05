@@ -1,0 +1,9 @@
+case_id,label,num_segments,num_frames_extracted,mean_intensity_avg,laplacian_var_avg,laplacian_var_max,fail_reasons,sample_frame_path,video_path
+c-AI016,c,7,105,85.22,14.2,22.14,{'blurry': 105},data/extracted_frames/c-AI016/c-AI016_seg_00123_frame_000.png,SGH ENT/images/c-AI-016/AI-016_trimmedvid.mp4
+c-AI020,c,10,150,82.9,13.2,21.74,{'blurry': 150},data/extracted_frames/c-AI020/c-AI020_seg_00160_frame_000.png,SGH ENT/images/c-AI-020/AI-020_trimmedvideo.mp4
+c-AI021,c,5,74,55.37,16.5,17.76,{'blurry': 74},data/extracted_frames/c-AI021/c-AI021_seg_00171_frame_000.png,SGH ENT/images/c-AI-021/AI-021_trimmedvid.mp4
+n-AI004,n,8,120,61.82,9.83,20.33,{'blurry': 120},data/extracted_frames/n-AI004/n-AI004_seg_00019_frame_000.png,SGH ENT/images/n-AI004/n-AI004.mp4
+n-AI005,n,5,75,61.41,10.55,21.51,{'blurry': 75},data/extracted_frames/n-AI005/n-AI005_seg_00031_frame_000.png,SGH ENT/images/n-AI005/n-AI005edit.mp4
+n-AI006,n,7,105,60.06,10.31,16.59,{'blurry': 105},data/extracted_frames/n-AI006/n-AI006_seg_00039_frame_000.png,SGH ENT/images/n-AI006/n-AI006.mp4
+n-AI007,n,6,90,58.24,10.67,17.51,"{'blurry': 89, 'near_black; blurry': 1}",data/extracted_frames/n-AI007/n-AI007_seg_00049_frame_000.png,SGH ENT/images/n-AI007/n-AI007.mp4
+n-AI018,n,9,135,86.24,13.38,21.72,{'blurry': 135},data/extracted_frames/n-AI018/n-AI018_seg_00140_frame_000.png,SGH ENT/images/n-AI-018/AI-018_trimmedvid.mp4

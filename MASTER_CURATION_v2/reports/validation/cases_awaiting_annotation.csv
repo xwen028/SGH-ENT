@@ -1,0 +1,6 @@
+case_id,label,video_path,manual_review_decision,manual_review_notes
+b-AI079,b,SGH ENT/raw/b-AI-079.mp4,REQUEST_ANNOTATION,Video shows nasopharyngoscopy footage. Anatomical structures visible. Could be annotated by clinician.
+b-AI083,b,SGH ENT/raw/b-AI-083.mp4,REQUEST_ANNOTATION,Video shows nasopharyngoscopy footage. Anatomical structures visible. Could be annotated by clinician.
+b-AI084,b,SGH ENT/raw/b-AI-084.mp4,REQUEST_ANNOTATION,Video shows nasopharyngoscopy footage. Anatomical structures visible. Could be annotated by clinician.
+b-AI085,b,SGH ENT/raw/b-AI-085.mp4,REQUEST_ANNOTATION,Video shows nasopharyngoscopy footage. Anatomical structures visible. Could be annotated by clinician.
+pt-AI019,pt,SGH ENT/images/pt-AI-019/AI-019_trimmedvid.mp4,REQUEST_ANNOTATION,Video shows nasopharyngoscopy footage. Anatomical structures visible. Could be annotated by clinician.

@@ -1,0 +1,97 @@
+[
+  {
+    "case_id": "b-AI079",
+    "label": "b",
+    "video_path": "SGH ENT/raw/b-AI-079.mp4",
+    "total_segment_records": 8,
+    "status_breakdown": {
+      "nil": 8
+    },
+    "raw_annotations": {
+      "white_left_anterior_nasal": "nil",
+      "white_right_anterior_nasal": "nil",
+      "white_post_nasal": "nil",
+      "white_pharynx_larynx": "nil",
+      "blue_left_anterior_nasal": "nil",
+      "blue_right_anterior_nasal": "nil",
+      "blue_post_nasal": "nil",
+      "blue_pharynx_larynx": "nil"
+    }
+  },
+  {
+    "case_id": "b-AI083",
+    "label": "b",
+    "video_path": "SGH ENT/raw/b-AI-083.mp4",
+    "total_segment_records": 8,
+    "status_breakdown": {
+      "nil": 8
+    },
+    "raw_annotations": {
+      "white_left_anterior_nasal": "nil",
+      "white_right_anterior_nasal": "nil",
+      "white_post_nasal": "nil",
+      "white_pharynx_larynx": "nil",
+      "blue_left_anterior_nasal": "nil",
+      "blue_right_anterior_nasal": "nil",
+      "blue_post_nasal": "nil",
+      "blue_pharynx_larynx": "nil"
+    }
+  },
+  {
+    "case_id": "b-AI084",
+    "label": "b",
+    "video_path": "SGH ENT/raw/b-AI-084.mp4",
+    "total_segment_records": 8,
+    "status_breakdown": {
+      "nil": 8
+    },
+    "raw_annotations": {
+      "white_left_anterior_nasal": "nil",
+      "white_right_anterior_nasal": "nil",
+      "white_post_nasal": "nil",
+      "white_pharynx_larynx": "nil",
+      "blue_left_anterior_nasal": "nil",
+      "blue_right_anterior_nasal": "nil",
+      "blue_post_nasal": "nil",
+      "blue_pharynx_larynx": "nil"
+    }
+  },
+  {
+    "case_id": "b-AI085",
+    "label": "b",
+    "video_path": "SGH ENT/raw/b-AI-085.mp4",
+    "total_segment_records": 8,
+    "status_breakdown": {
+      "nil": 8
+    },
+    "raw_annotations": {
+      "white_left_anterior_nasal": "nil",
+      "white_right_anterior_nasal": "nil",
+      "white_post_nasal": "nil",
+      "white_pharynx_larynx": "nil",
+      "blue_left_anterior_nasal": "nil",
+      "blue_right_anterior_nasal": "nil",
+      "blue_post_nasal": "nil",
+      "blue_pharynx_larynx": "nil"
+    }
+  },
+  {
+    "case_id": "pt-AI019",
+    "label": "pt",
+    "video_path": "SGH ENT/images/pt-AI-019/AI-019_trimmedvid.mp4",
+    "total_segment_records": 8,
+    "status_breakdown": {
+      "empty": 8
+    },
+    "raw_annotations": {
+      "white_left_anterior_nasal": "NaN",
+      "white_right_anterior_nasal": "NaN",
+      "white_post_nasal": "NaN",
+      "white_pharynx_larynx": "NaN",
+      "blue_left_anterior_nasal": "NaN",
+      "blue_right_anterior_nasal": "NaN",
+      "blue_post_nasal": "NaN",
+      "blue_pharynx_larynx": "NaN"
+    }
+  }
+]

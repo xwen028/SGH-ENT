@@ -1,0 +1,49 @@
+{
+  "qc_date": "20260326",
+  "thresholds": {
+    "min_mean_intensity": 20,
+    "min_laplacian_variance": 25,
+    "max_mean_intensity": 250
+  },
+  "total_frames": 12088,
+  "passed": 10193,
+  "failed": 1895,
+  "pass_rate": "84.3%",
+  "failure_breakdown": {
+    "blurry": 1884,
+    "near_black": 6,
+    "near_black; blurry": 5
+  },
+  "metrics_statistics": {
+    "mean_intensity": {
+      "mean": 87.37841154045094,
+      "median": 88.65020961934155,
+      "min": 3.0155533854166667,
+      "max": 230.11382884837963
+    },
+    "laplacian_variance": {
+      "mean": 127.51843875396958,
+      "median": 81.38770457690146,
+      "min": 1.2223155381897348,
+      "max": 15284.857742183282
+    }
+  },
+  "pass_rate_by_label": {
+    "n": {
+      "passed": 5678,
+      "total": 7215
+    },
+    "c": {
+      "passed": 3797,
+      "total": 4153
+    },
+    "b": {
+      "passed": 555,
+      "total": 555
+    },
+    "pt": {
+      "passed": 163,
+      "total": 165
+    }
+  }
+}
