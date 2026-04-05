@@ -3,7 +3,7 @@
 **Dataset:** Singapore General Hospital ENT Flexible Nasopharyngoscopy Videos  
 **Version:** MASTER_CURATION_v2
 
-**Extracted Frames:** [extracted_frames]([extracted_frames v3](https://smu-my.sharepoint.com/:f:/g/personal/markwen_smu_edu_sg/IgAaWLqxFqxnRq2czaGdsJz7AaDzd93hc7DLydgI-O1UPXA))
+**Extracted Frames:** ([extracted_frames](https://smu-my.sharepoint.com/:f:/g/personal/markwen_smu_edu_sg/IgAaWLqxFqxnRq2czaGdsJz7AaDzd93hc7DLydgI-O1UPXA))
 
 ## Executive Summary
 
