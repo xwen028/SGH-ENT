@@ -3,7 +3,7 @@
 **Dataset:** Singapore General Hospital ENT Flexible Nasopharyngoscopy Videos  
 **Version:** MASTER_CURATION_v2
 
-
+**Extracted Frames:** [extracted_frames]([extracted_frames v3](https://smu-my.sharepoint.com/:f:/g/personal/markwen_smu_edu_sg/IgAaWLqxFqxnRq2czaGdsJz7AaDzd93hc7DLydgI-O1UPXA))
 
 ## Executive Summary
 
@@ -132,7 +132,7 @@ The dataset was curated using validated notebook (`SGH ENT Dataset Curation.ipyn
 This delivery package contains the following components:
 
 ### 1. Extracted Frames (Primary Dataset)
-**Location:** `data/extracted_frames v3/`  
+**Location:** `data/extracted_frames/`  
 **Format:** PNG images organized by case_id  
 **Total:** 10193 QC-passed frames from 82 complete cases  
 **Naming convention:** `{case_id}_{segment_id}_frame_{frame_idx:04d}.png`
@@ -186,7 +186,6 @@ This delivery package contains the following components:
 
 - **FINAL_DATASET_SUMMARY.txt** - Human-readable summary report
 - **final_exclusion_summary.json** - Structured exclusion statistics
-- **FINAL_CURATION_REPORT.txt** - Detailed curation methodology
 
 
 
